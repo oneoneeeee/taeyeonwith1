@@ -5,6 +5,7 @@
 //   tp = true 表示台北相關（清單上會標「台北」）；同一個巡演裡台北相關的放最前面
 //   y = 年份（選填）；「回歸直播」分頁放回歸倒數直播重播，新的放最前面
 const CONCERTS = [
+  {s:"2026 TIMA", n:"Full Performance", t:"260823 TAEYEON 태연 - TIMA 2026 Full Performance", id:"brAPUepxzEU", b:"2026 TIMA 頒獎典禮的完整舞台（非官方上傳，使用者指定加入）。", y:2026},
   {s:"2025 The TENSE", n:"'Disaster' @Taipei", t:"TAEYEON CONCERT - The TENSE 'Disaster' Stage Video @Taipei", id:"pjtnavw1_ys", b:"台北場〈Disaster〉的舞台影像。", tp:true},
   {s:"2025 The TENSE", n:"'월식 (My Tragedy)' @Taipei", t:"TAEYEON CONCERT - The TENSE '월식 (My Tragedy)' Stage Video @Taipei", id:"km3N4IyLq7M", b:"台北場〈월식 (My Tragedy)〉的舞台影像。", tp:true},
   {s:"2025 The TENSE", n:"in TAIPEI vlog", t:"TAEYEON CONCERT in TAIPEI vlog (저의 이 허접한(?) 브이로그는 계속됩니다)", id:"fpbYwJt-iOA", b:"泰妍自己拍的台北場 vlog。", tp:true},
