@@ -696,11 +696,14 @@ function renderFilters(){
   const cats=["all",...Object.keys(T("cat")).filter(k=>news.some(n=>n.category===k))];
   cats.forEach(k=>{const b=el("button",null,k==="all"?T("all"):T("cat")[k]);b.type="button";b.setAttribute("aria-pressed",String(filter===k));b.onclick=()=>{filter=k;renderFilters();renderNews()};f.append(b)});
 }
+function newsTr(n){return (n&&n.tr&&lang!=="zh"&&lang!=="hk"&&n.tr[lang])||null}
 function renderNews(){
   const feed=$("feed");const list=news.filter(n=>filter==="all"||n.category===filter);
+  const nn=$("newsnote");nn.hidden=!T("newsNote")||!list.some(n=>!newsTr(n)||!newsTr(n).title);
   if(!list.length){feed.replaceChildren(el("div","empty",T("noNews")));return}
   feed.replaceChildren(...list.map(n=>{
-    const it=el("article","item");
+    const L=newsTr(n)||{};n={...n,title:L.title||n.title,summary:L.summary||n.summary};
+    const it=el("article","item");if(L.title)it.lang=LANGS[lang];
     const t=el("time",null,fmt(n.date));t.dateTime=n.date||"";
     const body=el("div");
     const h=el("h3");const u=safeUrl(n.url);
