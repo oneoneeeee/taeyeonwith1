@@ -265,6 +265,7 @@ footer{font-size:.8rem;color:var(--muted);border-top:1px solid var(--line);paddi
 /* F.L.Y. 台北場專區（TAENG DATE 裡，#taipei） */
 .tpcard{display:grid;gap:16px;padding:18px;margin-bottom:12px;border-radius:16px;background:var(--pearl);border:1px solid var(--line);scroll-margin-top:12px;min-width:0}
 .tpcard:focus{outline:none}
+.tpcard[hidden]{display:none}
 .tp-h{display:grid;gap:3px}.tp-h b{font-size:1.1rem}.tp-h span{font-weight:700;color:var(--rose)}.tp-h small{color:var(--muted);font-size:.8rem}
 .tp-info{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px;margin:0}
 .tp-info div{padding:10px 12px;border-radius:12px;background:var(--surface);border:1px solid var(--line);min-width:0}
@@ -445,7 +446,7 @@ ul.tp-chk{list-style:none;padding:0}
       <div class="remind-b"><a class="rbtn" href="unspecial.ics">加入 iPhone 行事曆</a><a class="rbtn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E6%B3%B0%E5%A6%8D%E3%80%8AUnspecial%E3%80%8B%E5%9B%9E%E6%AD%B8%20%F0%9F%8E%A7&dates=20261130T090000Z/20261130T100000Z&details=%E7%AC%AC%E5%9B%9B%E5%BC%B5%E6%AD%A3%E8%A6%8F%E5%B0%88%E8%BC%AF%E3%80%8AUnspecial%E3%80%8B%E4%BB%8A%E5%A4%A9%E7%99%BC%E8%A1%8C%EF%BC%81%0Ahttps%3A%2F%2Foneoneeeee.github.io%2Ftaeyeonwith1%2F" target="_blank" rel="noopener">加入 Google 日曆</a></div>
     </div>
     <div class="remind fly-only" id="flyremind">
-      <div class="remind-t"><b>🎫 台北場售票提醒</b><span>2027/4/3（六）台北大巨蛋</span><small>售票時間公布後會放在這裡，可一鍵加入行事曆</small></div>
+      <div class="remind-t" id="frbox"><b>🎫 台北場售票提醒</b><span>2027/4/3（六）台北大巨蛋</span><small>售票時間公布後會放在這裡，可一鍵加入行事曆</small></div>
     </div>
     <div class="tpcard" id="taipei" tabindex="-1" aria-labelledby="tp-h">
       <div class="tp-h"><b id="tp-h">🎫 F.L.Y. 台北場</b><span id="tpwhen">2027/4/3（六）· 台北大巨蛋</span><small>主辦：遠雄創藝｜還沒公布的寫「待公布」，主辦公告後會更新在這裡</small></div>
@@ -470,6 +471,11 @@ ul.tp-chk{list-style:none;padding:0}
         <small class="note">勾選只會記在這台裝置的瀏覽器裡。</small>
       </div>
       <div class="tp-src"><span>交通資料來源：</span><a href="https://news.tvbs.com.tw/sports/2411048" target="_blank" rel="noopener">TVBS 新聞 ↗</a><a href="https://udn.com/news/story/6656/9703355" target="_blank" rel="noopener">聯合新聞網 ↗</a><a href="https://www.cna.com.tw/news/aspt/202312020072.aspx" target="_blank" rel="noopener">中央社 ↗</a></div>
+    </div>
+    <div class="tpcard" id="stopcard" hidden tabindex="-1" aria-labelledby="st-h">
+      <div class="tp-h"><b id="st-h"></b><span id="stwhen"></span><small id="stsub"></small></div>
+      <dl class="tp-info" id="stinfo"></dl>
+      <div class="tp-now" id="stnow" hidden></div>
     </div>
     <div class="alerts" id="alerts"><div class="empty" data-i18n="alertsEmpty">搶票、新專輯發行這類重要日期會出現在這裡。</div></div>
   </section>
@@ -626,6 +632,13 @@ Object.assign(S.ko,{rand:"🎲 오늘 뭐 듣지?",srchAria:"영상 검색",srch
 Object.assign(S.th,{rand:"🎲 วันนี้ฟังเพลงไหนดี",srchAria:"ค้นหาวิดีโอ",srchPh:"ค้นหาวิดีโอ: ชื่อเพลง ซีรีส์…",srchNone:"ไม่พบผลลัพธ์ ลองคำค้นอื่นดูนะ",tpLink:"ข้อมูลรอบไทเป →"});
 Object.assign(S.ja,{rand:"🎲 今日なに聴く？",srchAria:"動画を検索",srchPh:"動画を検索：曲名、シリーズ…（日中韓英OK）",srchNone:"見つかりませんでした。別のキーワードで試してみてね",tpLink:"台北公演ページ →"});
 Object.assign(S.en,{rand:"🎲 What to play today",srchAria:"Search videos",srchPh:"Search videos: song, series… (EN/KO/中文)",srchNone:"No matches — try another keyword",tpLink:"Taipei show guide →"});
+/* 重要日期：依選的城市顯示該場（stRemind 售票提醒標題、stTitle 場次卡標題） */
+Object.assign(S.zh,{stTitle:c=>`F.L.Y. ${c}場`,stRemind:c=>`${c}場售票提醒`,stRemindNote:"售票時間公布後會放在這裡",stSub:"還沒公布的寫「待公布」，主辦公告後會更新在這裡",stDate:"日期",stVenue:"場地",stNow:"最新狀況",stSrc:"來源 ↗",stTba:"待公布"});
+Object.assign(S.hk,{stTitle:c=>`F.L.Y. ${c}場`,stRemind:c=>`${c}場售票提醒`,stRemindNote:"售票時間公佈之後會放喺呢度",stSub:"未公佈嘅寫「待公佈」，主辦公佈後會更新喺呢度",stDate:"日期",stVenue:"場地",stNow:"最新狀況",stSrc:"來源 ↗",stTba:"待公佈"});
+Object.assign(S.ko,{stTitle:c=>`F.L.Y. ${c} 공연`,stRemind:c=>`${c} 공연 예매 알림`,stRemindNote:"예매 일정이 발표되면 여기에 올려 드릴게요",stSub:"아직 발표되지 않은 항목은 '미정'으로 표시하고, 주최 측 공지 후 업데이트해요",stDate:"날짜",stVenue:"공연장",stNow:"최신 상황",stSrc:"출처 ↗",stTba:"미정"});
+Object.assign(S.th,{stTitle:c=>`F.L.Y. รอบ${c}`,stRemind:c=>`แจ้งเตือนขายบัตรรอบ${c}`,stRemindNote:"เมื่อประกาศวันขายบัตรแล้วจะอัปเดตไว้ที่นี่",stSub:"ข้อมูลที่ยังไม่ประกาศจะแสดงว่า \"รอประกาศ\" และจะอัปเดตหลังผู้จัดประกาศ",stDate:"วันที่",stVenue:"สถานที่",stNow:"สถานะล่าสุด",stSrc:"แหล่งที่มา ↗",stTba:"รอประกาศ"});
+Object.assign(S.ja,{stTitle:c=>`F.L.Y. ${c}公演`,stRemind:c=>`${c}公演チケットのお知らせ`,stRemindNote:"チケット情報が発表されたらここに載せます",stSub:"未発表の項目は「未定」と表示し、主催者の発表後に更新します",stDate:"日程",stVenue:"会場",stNow:"最新情報",stSrc:"出典 ↗",stTba:"未定"});
+Object.assign(S.en,{stTitle:c=>`F.L.Y. in ${c}`,stRemind:c=>`${c} ticket alert`,stRemindNote:"Ticket dates will be posted here once announced",stSub:"Anything not yet announced shows \"TBA\" and will be updated after the organizer's notice",stDate:"Date",stVenue:"Venue",stNow:"Latest",stSrc:"Source ↗",stTba:"TBA"});
 const TL=[
 {era:0},
 {d:"1989.03.09",i:{zh:["出生於韓國全州"],ko:["전주에서 태어남"],th:["เกิดที่เมืองช็อนจู ประเทศเกาหลีใต้"],ja:["韓国・全州で生まれる"],en:["Born in Jeonju, South Korea"]}},
@@ -652,7 +665,7 @@ const TL=[
 {d:"2026",i:{zh:["上《驚人的星期六》時，後輩 RESCENE Woni 當面演唱〈11:11〉","個人出道 11 週年","第四張正規專輯《Unspecial》（11/30 發行，主打〈Unspecial〉）"],ko:["「놀라운 토요일」에서 후배 RESCENE 원이가 「11:11」을 불러 줌","솔로 데뷔 11주년","정규 4집 「Unspecial」 (11/30 발매, 타이틀곡 「Unspecial」)"],th:["ในรายการ \"Amazing Saturday\" รุ่นน้อง Woni จาก RESCENE ร้อง \"11:11\" ต่อหน้า","ครบรอบ 11 ปีการเดบิวต์เดี่ยว","สตูดิโออัลบั้มที่ 4 \"Unspecial\" (วางจำหน่าย 30/11 เพลงไตเติ้ล \"Unspecial\")"],ja:["『驚きの土曜日』で後輩RESCENEのウォニが目の前で「11:11」を披露","ソロデビュー11周年","4thフルアルバム『Unspecial』（11/30発売、タイトル曲「Unspecial」）"],en:["On \"Amazing Saturday\", RESCENE's Woni sang \"11:11\" right in front of her","11th solo anniversary","4th full album \"Unspecial\" (out 11/30, title track \"Unspecial\")"]}},
 {d:"2027",big:1,i:{zh:["《F.L.Y.》亞洲巡演，1 月首爾開跑","4/3 台北大巨蛋"],ko:["아시아 투어 「F.L.Y.」, 1월 서울에서 시작","4/3 타이베이 돔"],th:["ทัวร์เอเชีย \"F.L.Y.\" เริ่มที่โซลเดือนมกราคม","3/4 ไทเปโดม"],ja:["アジアツアー「F.L.Y.」、1月ソウルからスタート","4/3 台北ドーム"],en:["\"F.L.Y.\" Asia tour kicks off in Seoul in January","Apr 3 — Taipei Dome"]}}
 ];
-let lang="zh",city="taipei",lastStops=[];
+let lang="zh",city="taipei",lastStops=[],tourData=[],tpForce=false;
 try{const v=JSON.parse(localStorage.getItem("ty-city")||"null");if(v&&S[v.lang]&&CITY[v.city]){lang=v.lang;city=v.city}}catch(e){}
 function T(k){return (S[lang]&&S[lang][k]!==undefined)?S[lang][k]:S.zh[k]}
 function cityName(id,fallback){const c=CITY[id];if(!c)return fallback||"";return c[lang==="hk"?"zh":lang]||c.zh}
@@ -868,7 +881,7 @@ const renderBehind=VL.behind=vidList({items:typeof BEHIND!=="undefined"?BEHIND:[
 const renderLiveClips=VL.liveclip=vidList({items:typeof LIVECLIPS!=="undefined"?LIVECLIPS:[],list:"lcs",player:"lcp",title:"lcT",desc:"lcB",ep:()=>"",name:x=>x.t,nowT:x=>x.t,nowB:x=>"TAENG LIVE"+(x.a?" · "+x.a:"")});
 // 分頁：平常只顯示「最新消息」，其他按按鈕才出現；網址 #mv、#concert… 可直接打開該分頁
 function showTab(k){
-  if(k==="live")k="liveclip";let anchor=null;if(k==="taipei"){k="alerts";anchor="taipei"}
+  if(k==="live")k="liveclip";let anchor=null;if(k==="taipei"){k="alerts";anchor="taipei";tpForce=true;$("taipei").hidden=false}
   const panels=[...document.querySelectorAll("[data-tab]")];if(!panels.some(p=>p.dataset.tab===k))k="news";
   panels.forEach(p=>{const on=p.dataset.tab===k;
     if(!on&&!p.hidden)p.querySelectorAll(".mvframe").forEach(f=>{if(f._yt)f._yt.stop()});
@@ -949,6 +962,27 @@ function renderTaipei(D){
   const done=tpChecked();$("tpchk").replaceChildren(...TP_CHK.map(([id,f])=>{const li=el("li"),lb=el("label"),cb=document.createElement("input");cb.type="checkbox";cb.checked=done.includes(id);
     cb.onchange=()=>{const s=new Set(tpChecked());cb.checked?s.add(id):s.delete(id);try{localStorage.setItem("ty-tpchk",JSON.stringify([...s]))}catch(e){}};lb.append(cb,el("span",null,f(tk.platform)));li.append(lb);return li}))}
 renderTaipei(null);
+// ===== 依選的城市切換「重要日期」：台北照原本的台北場專區；其他城市顯示該場卡片（data.json tour 的 guide 欄位，依語言） =====
+const FR0=$("frbox").innerHTML;
+function stRange(s){try{const a=parseDay(s.date),b=parseDay(s.endDate||s.date);if(!a)return s.dateLabel||"";
+  const L={zh:"zh-TW",hk:"zh-HK",ko:"ko",ja:"ja",th:"th-TH-u-ca-gregory",en:"en"}[lang]||"zh-TW";
+  const f=new Intl.DateTimeFormat(L,{year:"numeric",month:(lang==="en"||lang==="th")?"short":"numeric",day:"numeric",weekday:"short"});
+  return +a===+b||!f.formatRange?f.format(a):f.formatRange(a,b)}catch(e){return s.dateLabel||s.date||""}}
+function stGuide(s){const g=s&&s.guide;if(!g)return null;return g[lang]||(lang==="hk"&&g.zh)||g.en||g.zh||null}
+function renderStop(){
+  const isTp=city==="taipei",s=tourData.find(x=>x._id===city),g=stGuide(s),cn=cityName(city);
+  $("taipei").hidden=!isTp&&!tpForce;$("stopcard").hidden=isTp||!s;
+  const fr=$("frbox");
+  if(isTp&&(lang==="zh"||lang==="hk"))fr.innerHTML=FR0;
+  else fr.replaceChildren(el("b",null,"🎫 "+T("stRemind")(cn)),el("span",null,s?stRange(s)+" · "+venueName(s.venue||""):""),el("small",null,(!isTp&&g&&g.remind)||T("stRemindNote")));
+  fr.lang=LANGS[lang];
+  if(isTp||!s)return;
+  const sc=$("stopcard");sc.lang=LANGS[lang];
+  $("st-h").textContent="🎫 "+T("stTitle")(cn);$("stwhen").textContent=stRange(s)+" · "+venueName(s.venue||"");$("stsub").textContent=T("stSub");
+  const rows=[[T("stDate"),stRange(s)],[T("stVenue"),venueName(s.venue||"")],...((g&&g.rows)||[])];
+  $("stinfo").replaceChildren(...rows.map(([k,v])=>{const d=el("div");d.append(el("dt",null,k),el("dd",v?"":"tba",v||T("stTba")));return d}));
+  const now=$("stnow");
+  if(g&&g.now){now.replaceChildren(el("b",null,T("stNow")+"："),document.createTextNode(g.now));const u=safeUrl(s.guide.url);if(u){const a=el("a",null,T("stSrc"));a.href=u;a.target="_blank";a.rel="noopener";now.append(a)}now.hidden=false}else now.hidden=true}
 function loadYT(){if(window.YT||document.getElementById("ytapi"))return;const t=document.createElement("script");t.id="ytapi";t.src="https://www.youtube.com/iframe_api";document.head.append(t)}
 function dims(file){return new Promise(r=>{const u=URL.createObjectURL(file);const im=new Image();im.onload=()=>{r({w:im.naturalWidth,h:im.naturalHeight});URL.revokeObjectURL(u)};im.onerror=()=>{r({});URL.revokeObjectURL(u)};im.src=u})}
 async function setupUpload(db){
@@ -983,13 +1017,13 @@ $("lbx").onclick=closeLb;$("lbp").onclick=()=>openLb(cur-1);$("lbn").onclick=()=
 $("lb").addEventListener("click",e=>{if(e.target.id==="lb")closeLb()});
 document.addEventListener("keydown",e=>{if($("lb").hidden)return;if(e.key==="Escape")closeLb();if(e.key==="ArrowLeft")openLb(cur-1);if(e.key==="ArrowRight")openLb(cur+1)});
 
-function setLang(lg,c){lang=lg;city=c;try{localStorage.setItem("ty-city",JSON.stringify({lang,city}))}catch(e){}
-  renderCities();applyStatic();renderTimeline();renderTour(lastStops);renderFilters();renderNews();renderPhFilters();renderYrFilters();renderGallery();renderMvFilters();renderMvs();renderConcerts()}
+function setLang(lg,c){lang=lg;city=c;tpForce=false;try{localStorage.setItem("ty-city",JSON.stringify({lang,city}))}catch(e){}
+  renderCities();applyStatic();renderTimeline();renderTour(lastStops);renderFilters();renderNews();renderPhFilters();renderYrFilters();renderGallery();renderMvFilters();renderMvs();renderConcerts();renderStop()}
 renderCities();applyStatic();renderTimeline();$("headline").textContent=T("loading");
 (async()=>{
   const timer=setTimeout(()=>{if($("headline").dataset.loaded!=="1")$("headline").textContent=T("fail")},10000);
   try{const r=await fetch("data.json?v="+Date.now());if(r.ok){const D=await r.json();clearTimeout(timer);
-    renderMeta(D.meta||null);renderTour(D.tour||[]);renderTaipei(D);news=D.news||[];renderFilters();renderNews();mvs=(typeof SONGS!=="undefined"?SONGS:[]).slice().sort((a,b)=>b.y-a.y).map(x=>({title:x.t,year:x.y,mood:x.m,blurb:x.b,vid:x.id||null,url:x.id?null:"https://www.youtube.com/results?search_query="+encodeURIComponent(x.q||x.t)}));if(!mvs.length)mvs=D.mvs||[];renderMvFilters();renderMvs();mvInit();loadYT();
+    renderMeta(D.meta||null);renderTour(D.tour||[]);renderTaipei(D);tourData=D.tour||[];renderStop();news=D.news||[];renderFilters();renderNews();mvs=(typeof SONGS!=="undefined"?SONGS:[]).slice().sort((a,b)=>b.y-a.y).map(x=>({title:x.t,year:x.y,mood:x.m,blurb:x.b,vid:x.id||null,url:x.id?null:"https://www.youtube.com/results?search_query="+encodeURIComponent(x.q||x.t)}));if(!mvs.length)mvs=D.mvs||[];renderMvFilters();renderMvs();mvInit();loadYT();
     photos=D.photos||[];renderPhFilters();renderYrFilters();renderGallery()}}catch(e){}
   const db=await (window.claude?.use?.("db")??null);
   if(!db)return;
