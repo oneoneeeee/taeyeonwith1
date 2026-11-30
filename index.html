@@ -1023,7 +1023,7 @@ renderCities();applyStatic();renderTimeline();$("headline").textContent=T("loadi
 (async()=>{
   const timer=setTimeout(()=>{if($("headline").dataset.loaded!=="1")$("headline").textContent=T("fail")},10000);
   try{const r=await fetch("data.json?v="+Date.now());if(r.ok){const D=await r.json();clearTimeout(timer);
-    renderMeta(D.meta||null);renderTour(D.tour||[]);renderTaipei(D);tourData=D.tour||[];renderStop();news=D.news||[];renderFilters();renderNews();mvs=(typeof SONGS!=="undefined"?SONGS:[]).slice().sort((a,b)=>b.y-a.y).map(x=>({title:x.t,year:x.y,mood:x.m,blurb:x.b,vid:x.id||null,url:x.id?null:"https://www.youtube.com/results?search_query="+encodeURIComponent(x.q||x.t)}));if(!mvs.length)mvs=D.mvs||[];renderMvFilters();renderMvs();mvInit();loadYT();
+    renderMeta(D.meta||null);renderTour(D.tour||[]);renderTaipei(D);tourData=D.tour||[];renderStop();news=D.news||[];renderFilters();renderNews();mvs=(typeof SONGS!=="undefined"?SONGS:[]).map((x,i)=>[x,i]).sort((a,b)=>b[0].y-a[0].y||b[1]-a[1]).map(([x])=>x).map(x=>({title:x.t,year:x.y,mood:x.m,blurb:x.b,vid:x.id||null,url:x.id?null:"https://www.youtube.com/results?search_query="+encodeURIComponent(x.q||x.t)}));if(!mvs.length)mvs=D.mvs||[];renderMvFilters();renderMvs();mvInit();loadYT();
     photos=D.photos||[];renderPhFilters();renderYrFilters();renderGallery()}}catch(e){}
   const db=await (window.claude?.use?.("db")??null);
   if(!db)return;
