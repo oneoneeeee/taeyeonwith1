@@ -828,7 +828,7 @@ function mvStart(m){if(!m||!m.vid)return;mvKill();mvSetPlaying(false);
       onError:()=>{if(ytp===p)stepMv(1)}}})}
 function mvStop(){mvKill();mvSetPlaying(false);mvCover()}
 mvFrame._yt={stop(){if(ytp||mvFrame.querySelector("iframe"))mvStop()}};
-function mvInit(){if(mvCur&&mvs.includes(mvCur))return;mvCur=mvs.find(m=>m.vid==="4HG_CJzyX6A")||mvs.find(m=>m.vid)||null;if(mvCur){renderMvs();mvCover()}}
+function mvInit(){if(mvCur&&mvs.includes(mvCur))return;mvCur=mvs.find(m=>m.vid)||null;if(mvCur){renderMvs();mvCover()}}
 // 🎲 今天聽什麼：從目前篩選（全部／抒情／輕快）的歌裡隨機挑一首，不會連續兩次同一首
 function randMv(){const p=playable();if(!p.length)return;const c=p.length>1?p.filter(m=>m!==mvCur):p;playMv(c[Math.floor(Math.random()*c.length)],true)}
 $("mvrand").onclick=randMv;

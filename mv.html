@@ -194,7 +194,7 @@ document.addEventListener("keydown",e=>{if(e.target.matches("input,select"))retu
 // YouTube IFrame API
 window.onYouTubeIframeAPIReady=function(){
   const start=SONGS.findIndex(s=>s.id&&s.id===location.hash.slice(1));
-  const first=start>=0?start:SONGS.findIndex(s=>s.id==="4HG_CJzyX6A");
+  const first=start>=0?start:playable().reduce((b,i)=>b<0||SONGS[i].y>=SONGS[b].y?i:b,-1);
   cur=first;showNow();render();
   player=new YT.Player("yt",{host:"https://www.youtube-nocookie.com",videoId:SONGS[first].id,playerVars:{rel:0,playsinline:1,modestbranding:1},
     events:{onReady:()=>{ready=true},
