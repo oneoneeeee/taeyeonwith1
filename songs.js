@@ -36,5 +36,6 @@ const SONGS = [
   {t:"Heaven", y:2024, m:"soft", id:"oE8hAQie8fw", b:"2024 年的單曲。"},
   {t:"Letter To Myself", y:2024, m:"soft", id:"wqN1vLPX-no", b:"迷你六輯主打，寫給自己的信。"},
   {t:"인사 (Panorama)", y:2025, m:"soft", id:"xGhaNqnjgr4", b:"2025 年的單曲。"},
-  {t:"晚餐歌 (만찬가)（J-POP REMAKE）", y:2026, m:"soft", id:"H0GbvPY_Yl8", b:"J-POP REMAKE 企劃第一彈，翻唱 tuki. 的〈晚餐歌〉。"}
+  {t:"晚餐歌 (만찬가)（J-POP REMAKE）", y:2026, m:"soft", id:"H0GbvPY_Yl8", b:"J-POP REMAKE 企劃第一彈，翻唱 tuki. 的〈晚餐歌〉。"},
+  {t:"Unspecial", y:2026, m:"soft", id:"facbcD1b2B4", b:"第四張正規專輯同名主打，慵懶的 R&B，平凡日子裡的小小出走。"}
 ];
