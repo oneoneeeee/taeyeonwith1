@@ -3,12 +3,6 @@
   "alerts": [
    {
     "level": "warn",
-    "text": "《Unspecial》回歸倒數直播：台灣時間 11/30 下午4點（韓國時間 5點），在 YouTube、TikTok、Weverse 泰妍頻道同步播出，專輯一小時後上線。",
-    "url": "https://www.youtube.com/post/UgkxS_Cgy7eAgEzCHPz__aoeVl2y_lNQazfT",
-    "when": "11/30 16:00"
-   },
-   {
-    "level": "warn",
     "text": "台北場售票時間、票價和售票平台還沒公布。泰妍個人官方會員 GL 已於 11/13 開通，想搶會員預購可先準備，最終規則以台灣主辦遠雄創藝公告為準。",
     "url": "https://news.tvbs.com.tw/entertainment/jk-pop/4052922",
     "when": "待公布"
@@ -32,8 +26,8 @@
     "when": "~2027/1/6"
    }
   ],
-  "headline": "《Unspecial》今天台灣時間下午5點上線（4點有回歸倒數直播）；F.L.Y. 台北大巨蛋 2027/4/3 售票資訊仍待遠雄創藝公布。",
-  "updatedAt": "2026-11-30"
+  "headline": "《Unspecial》已上線（12首，主打 MV 在 SMTOWN 頻道）；首爾場今晚會員先購開跑，F.L.Y. 台北大巨蛋 2027/4/3 售票資訊仍待遠雄創藝公布。",
+  "updatedAt": "2026-12-01"
  },
  "tour": [
   {
@@ -690,26 +684,26 @@
   {
    "date": "2026-11-30",
    "category": "music",
-   "title": "《Unspecial》今天下午5點（台灣時間）上線，主打 MV 同步公開",
-   "summary": "睽違約四年九個月的第四張正規專輯《Unspecial》今天韓國時間晚上6點（台灣下午5點）全曲公開，共12首。同名主打是吉他線條鮮明的 R&B，唱的是倦怠感；MV 在 SMTOWN 頻道同步上線。泰妍形容這是「現在最像泰妍、不刻意的一張」。首爾聖水洞快閃店 12/1–12/7 登場。",
-   "source": "Joy News 24",
+   "title": "《Unspecial》正式上線，主打 MV 同步公開",
+   "summary": "睽違約四年九個月的第四張正規專輯《Unspecial》11/30 韓國時間晚上6點（台灣下午5點）全曲公開，共12首。同名主打是吉他線條鮮明的 R&B，唱的是倦怠感；MV 在 SMTOWN 頻道同步上線。泰妍形容這是「現在最像泰妍、不刻意的一張」。首爾聖水洞 MM성수 快閃店 12/1–12/7 開放，有 MV 投影室、拍貼機和周邊。",
+   "source": "Joy News 24、UPI、싱글리스트",
    "url": "https://www.joynews24.com/view/2031702",
    "tr": {
     "ko": {
-     "title": "《Unspecial》 오늘 오후 6시(한국 시간) 발매, 타이틀곡 MV 동시 공개",
-     "summary": "약 4년 9개월 만의 정규 4집 《Unspecial》이 오늘 한국 시간 오후 6시에 전곡 공개됐어요. 총 12곡이에요. 동명 타이틀곡은 기타 선율이 돋보이는 R&B로, 권태로움을 노래해요. MV는 SMTOWN 채널에서 동시에 공개됐어요. 태연은 이번 앨범을 \"지금 가장 태연다운, 애쓰지 않은 앨범\"이라고 소개했어요. 서울 성수동 팝업스토어는 12/1–12/7에 열려요."
+     "title": "정규 4집 《Unspecial》 발매, 타이틀곡 MV 동시 공개",
+     "summary": "약 4년 9개월 만의 정규 4집 《Unspecial》이 11/30 한국 시간 오후 6시에 전곡 공개됐어요. 총 12곡이에요. 동명 타이틀곡은 기타 선율이 돋보이는 R&B로, 권태로움을 노래해요. MV는 SMTOWN 채널에서 동시에 공개됐어요. 태연은 이번 앨범을 \"지금 가장 태연다운, 애쓰지 않은 앨범\"이라고 소개했어요. 서울 성수동 MM성수 팝업스토어는 12/1–12/7에 열리며, MV 미디어룸과 포토부스, 굿즈존이 있어요."
     },
     "ja": {
-     "title": "『Unspecial』今日18時（韓国時間）リリース、タイトル曲MVも同時公開",
-     "summary": "約4年9か月ぶりの4thフルアルバム『Unspecial』が今日、韓国時間18時（台湾17時）に全曲公開されました。全12曲。同名タイトル曲はギターの旋律が印象的なR&Bで、倦怠感を歌っています。MVはSMTOWNチャンネルで同時公開。テヨンは「今いちばんテヨンらしい、気負わない一枚」と語っています。ソウル聖水洞のポップアップストアは12/1〜12/7に開催。"
+     "title": "4thフルアルバム『Unspecial』リリース、タイトル曲MVも同時公開",
+     "summary": "約4年9か月ぶりの4thフルアルバム『Unspecial』が11/30の韓国時間18時に全曲公開されました。全12曲。同名タイトル曲はギターの旋律が印象的なR&Bで、倦怠感を歌っています。MVはSMTOWNチャンネルで同時公開。テヨンは「今いちばんテヨンらしい、気負わない一枚」と語っています。ソウル聖水洞「MM성수」のポップアップストアは12/1〜12/7開催、MV上映ルームやフォトブース、グッズ販売も。"
     },
     "th": {
-     "title": "《Unspecial》ปล่อยวันนี้ 18:00 (เวลาเกาหลี) พร้อม MV เพลงไตเติล",
-     "summary": "สตูดิโออัลบั้มชุดที่ 4 《Unspecial》 ในรอบราว 4 ปี 9 เดือน ปล่อยครบทุกเพลงวันนี้ 18:00 เวลาเกาหลี (16:00 เวลาไทย) รวม 12 เพลง เพลงไตเติลชื่อเดียวกับอัลบั้มเป็น R&B ที่โดดเด่นด้วยเสียงกีตาร์ ร้องถึงความเบื่อหน่าย MV เปิดตัวพร้อมกันทางช่อง SMTOWN แทยอนบอกว่านี่คือ \"อัลบั้มที่เป็นแทยอนที่สุดในตอนนี้ แบบไม่ต้องพยายาม\" ป๊อปอัปสโตร์ที่ซองซู โซล เปิด 1–7 ธ.ค."
+     "title": "สตูดิโออัลบั้ม 《Unspecial》 ปล่อยแล้ว พร้อม MV เพลงไตเติล",
+     "summary": "สตูดิโออัลบั้มชุดที่ 4 《Unspecial》 ในรอบราว 4 ปี 9 เดือน ปล่อยครบทุกเพลงเมื่อ 30 พ.ย. 18:00 เวลาเกาหลี (16:00 เวลาไทย) รวม 12 เพลง เพลงไตเติลชื่อเดียวกับอัลบั้มเป็น R&B ที่โดดเด่นด้วยเสียงกีตาร์ ร้องถึงความเบื่อหน่าย MV เปิดตัวพร้อมกันทางช่อง SMTOWN แทยอนบอกว่านี่คือ \"อัลบั้มที่เป็นแทยอนที่สุดในตอนนี้ แบบไม่ต้องพยายาม\" ป๊อปอัปสโตร์ MM Seongsu ที่โซล เปิด 1–7 ธ.ค. มีห้องฉาย MV โฟโต้บูธ และโซนสินค้า"
     },
     "en": {
-     "title": "Unspecial is out today at 6 PM KST, with the title track MV",
-     "summary": "Taeyeon's fourth full album Unspecial, her first in about four years and nine months, dropped in full today at 6 PM KST with 12 tracks. The title track is a guitar-led R&B song about feeling burned out, and its MV premiered on the SMTOWN channel at the same time. Taeyeon called it \"the most me right now, an album that doesn't try too hard.\" A pop-up store opens in Seongsu, Seoul, Dec 1–7."
+     "title": "Unspecial is out, with the title track MV",
+     "summary": "Taeyeon's fourth full album Unspecial, her first in about four years and nine months, dropped in full on Nov 30 at 6 PM KST with 12 tracks. The title track is a guitar-led R&B song about feeling burned out, and its MV premiered on the SMTOWN channel at the same time. Taeyeon called it \"the most me right now, an album that doesn't try too hard.\" A pop-up at MM Seongsu in Seoul runs Dec 1–7, with an MV media room, photo booth and merch."
     }
    }
   },
