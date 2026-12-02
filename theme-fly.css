@@ -179,3 +179,4 @@ html[data-theme="fly"]{scrollbar-gutter:stable}
 [data-theme="fly"] .tp-info div{background:var(--pearl);border-color:var(--fly-cardline)}
 [data-theme="fly"] .tp-now{background:var(--pearl)}
 [data-theme="fly"] .stub .tplink{color:#fff;text-shadow:0 0 10px rgba(127,227,240,.7)}
+[data-theme="fly"] .langs button[aria-pressed="true"]{background:var(--fly-cyan);border-color:var(--fly-cyan);color:var(--fly-navy)}
