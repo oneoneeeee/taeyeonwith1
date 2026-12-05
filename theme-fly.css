@@ -73,6 +73,20 @@
   background:var(--fly-card);border:1px solid var(--fly-cardline);border-radius:20px;padding:18px;
   -webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2);
   box-shadow:0 18px 40px -28px rgba(4,40,70,.55)}
+/* 滑動順暢（2026-12-05）：毛玻璃模糊每一格畫面都要重算，佔捲動時重繪成本約九成。
+   只留頁面最上面（後面有水面光紋、看得出模糊效果）的城市列與票券卡；
+   下面的長卡片後面只有平滑漸層，模糊看不出差別，就不做；
+   卡片裡面的小元件（新聞列表、城市按鈕、巡演表等）疊兩層模糊也看不出來，一律不做。 */
+[data-theme="fly"] .wrap section,[data-theme="fly"] .tabbar,
+[data-theme="fly"] .wrap section *,[data-theme="fly"] .citybar *,[data-theme="fly"] .tabbar *,[data-theme="fly"] .ticket *{
+  -webkit-backdrop-filter:none;backdrop-filter:none}
+/* 原本卡片裡的小元件自己也有模糊，瀏覽器會在它底下多疊一層卡片底色（看起來比較白／比較深）；
+   拿掉模糊後直接把那層底色畫回去，顏色跟原本一樣 */
+[data-theme="fly"] .wrap section .feed,[data-theme="fly"] .wrap section .empty{background:var(--fly-card)}
+[data-theme="fly"] .wrap section .tour,[data-theme="fly"] .wrap section .tourposter,[data-theme="fly"] .wrap section .mv,
+[data-theme="fly"] .wrap section .add,[data-theme="fly"] .citybar .cities button:not([aria-pressed="true"]){background:linear-gradient(var(--surface),var(--surface)) var(--fly-card)}
+[data-theme="fly"] .wrap section .alert{background:linear-gradient(var(--pearl),var(--pearl)) var(--fly-card)}
+[data-theme="fly"] .wrap section .mv.on{background:linear-gradient(var(--rose-soft),var(--rose-soft)) var(--fly-card)}
 [data-theme="fly"] .citybar{padding:12px 14px}
 [data-theme="fly"] .tabbar{padding:10px 12px}
 @media (max-width:480px){[data-theme="fly"] .wrap section{padding:14px 12px;border-radius:16px}}
