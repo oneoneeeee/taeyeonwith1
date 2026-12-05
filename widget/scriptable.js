@@ -52,7 +52,7 @@ function script(stack, s, size) {
 
 function md(s) { return (s || "").slice(5).replace("-", "/"); }
 function section(w, title) { txt(w, title, 12, CYAN, { bold: true }); w.addSpacer(4); }
-function buildLarge(w, d, focus, next, news) {
+function buildLarge(w, d, focus, next, news, photos) {
   w.addSpacer(4);
   if (next && focus && next._id !== focus._id) {
     const r = w.addStack(); r.centerAlignContent();
@@ -61,14 +61,14 @@ function buildLarge(w, d, focus, next, news) {
   }
   w.addSpacer();
   section(w, "最新消息");
-  for (const it of news.slice(0, 4)) {
+  for (const it of news.slice(0, 3)) {
     const r = w.addStack(); r.topAlignContent();
     const dt = r.addStack(); dt.size = new Size(44, 0);
     txt(dt, md(it.date), 12, DIM);
     txt(r, it.title, 13, WHITE, { lines: 1, min: 0.85 });
-    w.addSpacer(4);
+    w.addSpacer(3);
   }
-  const al = ((d.meta && d.meta.alerts) || []).slice(0, 3);
+  const al = ((d.meta && d.meta.alerts) || []).slice(0, 2);
   if (al.length) {
     w.addSpacer();
     section(w, "重要日期");
@@ -80,8 +80,32 @@ function buildLarge(w, d, focus, next, news) {
       w.addSpacer(6);
     }
   }
-  w.addSpacer();
-  txt(w, "更新 " + ((d.meta && d.meta.updatedAt) || "") + "　點一下打開應援站", 10, DIM);
+  // 跑馬燈照片：每次更新隨機換一批
+  if (photos.length) {
+    w.addSpacer();
+    const row = w.addStack(); row.centerAlignContent();
+    photos.forEach((im, i) => {
+      if (i) row.addSpacer();
+      const iv = row.addImage(im);
+      iv.imageSize = new Size(64, 64);
+      iv.cornerRadius = 12;
+      iv.applyFillingContentMode();
+    });
+  }
+}
+
+async function loadPhotos(k) {
+  try {
+    const list = (await new Request(SITE + "widget/photos.json").loadJSON()).n || [];
+    const pick = [];
+    while (pick.length < k && pick.length < list.length) {
+      const n = list[Math.floor(Math.random() * list.length)];
+      if (!pick.includes(n)) pick.push(n);
+    }
+    const ims = await Promise.all(pick.map(n =>
+      new Request(SITE + "widget/thumbs/t" + String(n).padStart(3, "0") + ".jpg").loadImage().catch(() => null)));
+    return ims.filter(Boolean);
+  } catch (e) { return []; }
 }
 
 async function build() {
@@ -116,7 +140,7 @@ async function build() {
   // 倒數
   if (focus) {
     const row = w.addStack(); row.bottomAlignContent();
-    const big = fam === "small" ? 30 : fam === "large" ? 40 : 34;
+    const big = fam === "small" ? 30 : fam === "large" ? 36 : 34;
     txt(row, dayLabel(focus, now), big, WHITE, { font: Font.heavyRoundedSystemFont(big) });
     if (fam !== "small") {
       row.addSpacer(10);
@@ -137,7 +161,7 @@ async function build() {
     return w;
   }
 
-  if (fam === "large") return buildLarge(w, d, focus, next, news), w;
+  if (fam === "large") return buildLarge(w, d, focus, next, news, await loadPhotos(4)), w;
 
   w.addSpacer(8);
   if (next && focus && next._id !== focus._id) {
