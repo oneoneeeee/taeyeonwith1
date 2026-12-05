@@ -69,7 +69,7 @@ code,.code{font-family:var(--mono);font-size:13px}
 <div class="card">
   <h2>② 複製小工具程式</h2>
   <button class="cp big" onclick="cpScript(this)">📋 一鍵複製程式碼</button>
-  <p class="note">複製不了的話，打開 <a href="widget/scriptable.js" target="_blank">這個檔案</a>，長按 → 全選 → 拷貝。</p>
+  <p class="note">這段程式只要貼一次，之後小工具改版會自動更新，不用重貼。複製不了的話，打開 <a href="widget/loader.js" target="_blank">這個檔案</a>，長按 → 全選 → 拷貝。</p>
 </div>
 <div class="card">
   <h2>③ 貼進 Scriptable</h2>
@@ -167,8 +167,8 @@ function done(b,ok){var o=b.textContent;b.textContent=ok?'✅ 已複製':'❌ �
 function copyText(t,b){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(function(){done(b,1)},function(){fallback(t,b)})}else fallback(t,b)}
 function fallback(t,b){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();a.setSelectionRange(0,t.length);var ok=false;try{ok=document.execCommand('copy')}catch(e){}document.body.removeChild(a);done(b,ok)}
 function cp(id,b){copyText(document.getElementById(id).textContent,b)}
-var SRC=null;fetch('widget/scriptable.js?v='+Date.now()).then(function(r){return r.text()}).then(function(t){SRC=t});
-function cpScript(b){if(SRC)copyText(SRC,b);else fetch('widget/scriptable.js').then(function(r){return r.text()}).then(function(t){SRC=t;copyText(t,b)})}
+var SRC=null;fetch('widget/loader.js?v='+Date.now()).then(function(r){return r.text()}).then(function(t){SRC=t});
+function cpScript(b){if(SRC)copyText(SRC,b);else fetch('widget/loader.js?v='+Date.now()).then(function(r){return r.text()}).then(function(t){SRC=t;copyText(t,b)})}
 // 預覽卡片用真的資料
 fetch('data.json?v='+Date.now()).then(function(r){return r.json()}).then(function(d){
   var tp=(d.tour||[]).find(function(t){return t._id==='taipei'});if(tp){
