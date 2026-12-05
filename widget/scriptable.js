@@ -39,7 +39,7 @@ function txt(stack, s, size, color, opts = {}) {
   t.font = opts.font || (opts.bold ? Font.boldSystemFont(size) : Font.systemFont(size));
   t.textColor = color;
   t.lineLimit = opts.lines || 1;
-  t.minimumScaleFactor = 0.6;
+  t.minimumScaleFactor = opts.min || ((opts.lines || 1) > 1 ? 0.9 : 0.6);
   return t;
 }
 function script(stack, s, size) {
@@ -48,6 +48,40 @@ function script(stack, s, size) {
   t.textColor = WHITE;
   t.lineLimit = 1;
   return t;
+}
+
+function md(s) { return (s || "").slice(5).replace("-", "/"); }
+function section(w, title) { txt(w, title, 12, CYAN, { bold: true }); w.addSpacer(4); }
+function buildLarge(w, d, focus, next, news) {
+  w.addSpacer(4);
+  if (next && focus && next._id !== focus._id) {
+    const r = w.addStack(); r.centerAlignContent();
+    txt(r, "下一站　", 13, CYAN, { bold: true });
+    txt(r, next.city + " " + next.dateLabel + " · " + (next.status || ""), 13, SOFT);
+  }
+  w.addSpacer();
+  section(w, "最新消息");
+  for (const it of news.slice(0, 4)) {
+    const r = w.addStack(); r.topAlignContent();
+    const dt = r.addStack(); dt.size = new Size(44, 0);
+    txt(dt, md(it.date), 12, DIM);
+    txt(r, it.title, 13, WHITE, { lines: 1, min: 0.85 });
+    w.addSpacer(4);
+  }
+  const al = ((d.meta && d.meta.alerts) || []).slice(0, 3);
+  if (al.length) {
+    w.addSpacer();
+    section(w, "重要日期");
+    for (const a of al) {
+      const r = w.addStack(); r.topAlignContent();
+      const wh = r.addStack(); wh.size = new Size(74, 0);
+      txt(wh, a.when || "", 12, CYAN, { bold: true, min: 0.75 });
+      txt(r, a.text, 12, SOFT, { lines: 2, min: 1 });
+      w.addSpacer(6);
+    }
+  }
+  w.addSpacer();
+  txt(w, "更新 " + ((d.meta && d.meta.updatedAt) || "") + "　點一下打開應援站", 10, DIM);
 }
 
 async function build() {
@@ -59,7 +93,7 @@ async function build() {
   g.startPoint = new Point(0, 0); g.endPoint = new Point(1, 1);
   w.backgroundGradient = g;
   w.url = SITE;
-  w.setPadding(14, 16, 14, 16);
+  w.setPadding(fam === "large" ? 12 : 14, 16, fam === "large" ? 12 : 14, 16);
   w.refreshAfterDate = new Date(Date.now() + 60 * 60 * 1000);
 
   const d = await loadData();
@@ -82,12 +116,14 @@ async function build() {
   // 倒數
   if (focus) {
     const row = w.addStack(); row.bottomAlignContent();
-    txt(row, dayLabel(focus, now), fam === "small" ? 30 : 34, WHITE, { font: Font.heavyRoundedSystemFont(fam === "small" ? 30 : 34) });
+    const big = fam === "small" ? 30 : fam === "large" ? 40 : 34;
+    txt(row, dayLabel(focus, now), big, WHITE, { font: Font.heavyRoundedSystemFont(big) });
     if (fam !== "small") {
       row.addSpacer(10);
       const info = row.addStack(); info.layoutVertically();
-      txt(info, focus.city + "場 · " + focus.dateLabel, 13, CYAN, { bold: true });
-      txt(info, focus.venue + " · " + (focus.status || ""), 11, SOFT);
+      const L = fam === "large";
+      txt(info, focus.city + "場 · " + focus.dateLabel, L ? 15 : 13, CYAN, { bold: true });
+      txt(info, focus.venue + " · " + (focus.status || ""), L ? 12 : 11, SOFT);
     }
     if (fam === "small") {
       txt(w, focus.city + " " + focus.dateLabel, 12, CYAN, { bold: true });
@@ -101,31 +137,19 @@ async function build() {
     return w;
   }
 
+  if (fam === "large") return buildLarge(w, d, focus, next, news), w;
+
   w.addSpacer(8);
   if (next && focus && next._id !== focus._id) {
     txt(w, "下一站　" + next.city + " " + next.dateLabel + " · " + (next.status || ""), 11, SOFT);
     w.addSpacer(6);
   }
-
-  // 最新消息
-  const n = fam === "large" ? 3 : 1;
   txt(w, "最新消息", 10, CYAN, { bold: true });
   w.addSpacer(2);
-  for (const it of news.slice(0, n)) {
+  for (const it of news.slice(0, 1)) {
     const r = w.addStack(); r.topAlignContent();
     txt(r, (it.date || "").slice(5).replace("-", "/") + "  ", 11, DIM);
     txt(r, it.title, 12, WHITE, { lines: 2 });
-    w.addSpacer(fam === "large" ? 5 : 2);
-  }
-
-  if (fam === "large") {
-    const al = ((d.meta && d.meta.alerts) || []).slice(0, 2);
-    if (al.length) {
-      w.addSpacer(4);
-      txt(w, "重要日期", 10, CYAN, { bold: true });
-      w.addSpacer(2);
-      for (const a of al) { txt(w, (a.when ? a.when + "　" : "") + a.text, 11, SOFT, { lines: 2 }); w.addSpacer(3); }
-    }
   }
   w.addSpacer();
   txt(w, "更新 " + ((d.meta && d.meta.updatedAt) || ""), 9, DIM);
