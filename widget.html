@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d4a6e">
+<title>To. TAEYEON · 手機桌面小工具</title>
+<link rel="icon" href="favicon.png?v=sig2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+:root{--ink:#e6f8fc;--muted:#a5cadb;--cyan:#7fe3f0;--card:rgba(4,26,44,.62);--line:rgba(160,230,245,.2);
+  --body:"Noto Sans TC",system-ui,-apple-system,"PingFang TC",sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--body);color:var(--ink);line-height:1.7;
+  background:linear-gradient(180deg,#14608a 0,#0d4a6e 14%,#08354f 40%,#05223a 70%,#020e1b 100%) #020e1b;min-height:100vh}
+.wrap{max-width:720px;margin:0 auto;padding:28px 18px 60px}
+a{color:var(--cyan)}
+.back{font-size:14px;text-decoration:none}
+h1{font-family:"Great Vibes","Snell Roundhand",cursive;font-weight:400;font-size:clamp(34px,11vw,52px);margin:14px 0 0;line-height:1.2;color:#fff;white-space:nowrap}
+.sub{color:var(--muted);margin:4px 0 22px}
+.tabs{display:flex;gap:8px;margin-bottom:16px}
+.tabs button{flex:1;font:inherit;font-weight:700;padding:10px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.tabs button.on{background:var(--cyan);color:#05324a;border-color:var(--cyan)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 18px 8px;margin-bottom:16px}
+.card h2{margin:0 0 6px;font-size:18px}
+.card p{margin:6px 0}
+ol{padding-left:22px;margin:8px 0 12px}
+li{margin:6px 0}
+.note{color:var(--muted);font-size:14px}
+code,.code{font-family:var(--mono);font-size:13px}
+.code{display:block;white-space:pre-wrap;word-break:break-all;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0}
+.cp{font:inherit;font-size:14px;font-weight:700;padding:8px 14px;border-radius:999px;border:0;background:var(--cyan);color:#05324a;cursor:pointer;margin:4px 0 10px}
+.big{display:block;width:100%;padding:13px;font-size:16px}
+.f{margin:12px 0 4px;font-weight:700}
+.prev{background:linear-gradient(135deg,#064c72,#085e86 55%,#0e6a92);border-radius:22px;padding:14px 16px;max-width:340px;margin:10px 0 14px;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.prev .t{display:flex;justify-content:space-between;align-items:center}
+.prev .s{font-family:"Great Vibes","Snell Roundhand",cursive;font-size:24px;color:#fff}
+.prev .fly{color:var(--cyan);font-weight:700;font-size:12px}
+.prev .d{font-size:32px;font-weight:800;color:#fff;margin-right:10px}
+.prev .row{display:flex;align-items:flex-end}
+.prev .c{color:var(--cyan);font-weight:700;font-size:13px}
+.prev .v{color:rgba(255,255,255,.78);font-size:12px}
+.prev .n{font-size:12px;color:#fff;margin-top:8px}
+.hide{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="./">← 回到應援站</a>
+<h1>To. TAEYEON</h1>
+<p class="sub">手機桌面小工具：台北場倒數、下一站、最新消息，跟著網站每天自動更新。</p>
+
+<div class="tabs"><button id="b-ios" class="on" onclick="sw('ios')">iPhone</button><button id="b-and" onclick="sw('and')">Android</button></div>
+
+<div class="prev" aria-hidden="true">
+  <div class="t"><span class="s">To. TAEYEON</span><span class="fly">F.L.Y.</span></div>
+  <div class="row"><span class="d" id="pd">D-</span><div><div class="c" id="pc">台北場 · 4/3</div><div class="v" id="pv">台北大巨蛋</div></div></div>
+  <div class="n" id="pn"></div>
+</div>
+<p class="note">↑ 大概長這樣（實際樣子依手機與小工具大小略有不同）</p>
+
+<!-- iPhone -->
+<section id="ios">
+<div class="card">
+  <h2>① 安裝 Scriptable（免費）</h2>
+  <p>App Store 搜尋「Scriptable」，或直接點 <a href="https://apps.apple.com/app/scriptable/id1405459188" target="_blank" rel="noopener">這裡下載</a>。</p>
+</div>
+<div class="card">
+  <h2>② 複製小工具程式</h2>
+  <button class="cp big" onclick="cpScript(this)">📋 一鍵複製程式碼</button>
+  <p class="note">複製不了的話，打開 <a href="widget/scriptable.js" target="_blank">這個檔案</a>，長按 → 全選 → 拷貝。</p>
+</div>
+<div class="card">
+  <h2>③ 貼進 Scriptable</h2>
+  <ol>
+    <li>打開 Scriptable，按右上角「＋」。</li>
+    <li>點畫面空白處，長按 →「貼上」。</li>
+    <li>點最上面的標題（Untitled Script），改名成「泰妍」。</li>
+    <li>按左上角「Done」完成。</li>
+  </ol>
+  <p class="note">可以先點一下這個腳本，會預覽小工具長怎樣。</p>
+</div>
+<div class="card">
+  <h2>④ 放到主畫面</h2>
+  <ol>
+    <li>長按主畫面空白處，直到圖示開始晃動。</li>
+    <li>按左上角「編輯」→「加入小工具」。</li>
+    <li>搜尋或往下找「Scriptable」，選大小（小／中／大都可以）→「加入小工具」。</li>
+    <li>點一下剛放好的小工具（還在晃動時），「Script」選「泰妍」。</li>
+    <li>其他設定維持預設就好（點小工具會直接打開應援站）。</li>
+    <li>點空白處完成 🎉</li>
+  </ol>
+</div>
+<div class="card">
+  <h2>想倒數別場？</h2>
+  <p>在第 ④ 步的設定裡，「Parameter」填城市代號就會改成倒數那一場：</p>
+  <p><code>seoul</code> 首爾、<code>macau</code> 澳門、<code>bangkok</code> 曼谷、<code>hongkong</code> 香港、<code>taipei</code> 台北、<code>tokyo</code> 東京。不填＝台北。</p>
+  <p class="note">可以放兩個小工具，一個台北、一個澳門。資料大約每小時自動更新一次（iPhone 會自己決定確切時間）。</p>
+</div>
+</section>
+
+<!-- Android -->
+<section id="and" class="hide">
+<div class="card">
+  <h2>① 安裝 KWGT（免費）</h2>
+  <p>Play 商店搜尋「KWGT Kustom Widget Maker」，或點 <a href="https://play.google.com/store/apps/details?id=org.kustom.widget" target="_blank" rel="noopener">這裡下載</a>。免費版就能自己做小工具（Pro 版才能匯入別人的檔案，這裡用不到）。</p>
+</div>
+<div class="card">
+  <h2>② 放一個空白小工具</h2>
+  <ol>
+    <li>長按主畫面空白處 →「小工具」。</li>
+    <li>找到「KWGT」，選 <b>4×2</b> 那個，拖到主畫面。</li>
+    <li>點一下這個空白小工具，會打開 KWGT 編輯畫面。</li>
+    <li>如果出現範本清單，按右上角「＋」（建立新的空白小工具）。</li>
+  </ol>
+</div>
+<div class="card">
+  <h2>③ 設背景色</h2>
+  <ol>
+    <li>點「Background」（背景）分頁。</li>
+    <li>Type 選「Flat color」，顏色填 <code>#085E86</code>（F.L.Y. 水藍）。</li>
+    <li>回到「Items」，右上角「＋」→「Shape」可以加圓角矩形；不加也可以。</li>
+  </ol>
+</div>
+<div class="card">
+  <h2>④ 加四行文字</h2>
+  <p>按右上角「＋」→「Text」，加好後點那行文字 →「Text」欄位 → 把原本內容刪掉、貼上下面的公式。重複四次：</p>
+
+  <p class="f">第 1 行：標題</p>
+  <span class="code" id="k1">To. TAEYEON · F.L.Y.</span><button class="cp" onclick="cp('k1',this)">複製</button>
+
+  <p class="f">第 2 行：台北場倒數（字可以調大，例如 Size 40）</p>
+  <span class="code" id="k2">台北場 D-$tf(2027y04M03d23h59m59s, D)$</span><button class="cp" onclick="cp('k2',this)">複製</button>
+  <p class="note">如果顯示怪怪的，改貼這個（會顯示「4 個月後」這種寫法）：<code>台北場 $tf(2027y04M03d19h00m00s)$</code></p>
+
+  <p class="f">第 3 行：最新消息</p>
+  <span class="code" id="k3">$wg("https://oneoneeeee.github.io/taeyeonwith1/data.json", json, .news[0].title)$</span><button class="cp" onclick="cp('k3',this)">複製</button>
+
+  <p class="f">第 4 行：現況一句話</p>
+  <span class="code" id="k4">$wg("https://oneoneeeee.github.io/taeyeonwith1/data.json", json, .meta.headline)$</span><button class="cp" onclick="cp('k4',this)">複製</button>
+  <p class="note">文字顏色建議白色，第 2 行可以用淡青 <code>#7FE3F0</code>。第 3、4 行在「Text」設定裡把「Max lines」調成 2，太長才不會被切掉。</p>
+</div>
+<div class="card">
+  <h2>⑤ 點小工具打開網站（可選）</h2>
+  <ol>
+    <li>點第 1 行文字 →「Touch」分頁 →「＋」。</li>
+    <li>Action 選「Open Link」，網址貼：</li>
+  </ol>
+  <span class="code" id="k5">https://oneoneeeee.github.io/taeyeonwith1/</span><button class="cp" onclick="cp('k5',this)">複製</button>
+</div>
+<div class="card">
+  <h2>⑥ 存檔</h2>
+  <p>按右上角的磁碟圖示 💾 存檔，回到主畫面就會看到了 🎉</p>
+  <p class="note">消息會跟著網站自動更新（KWGT 會定期重抓，通常一小時內）。</p>
+</div>
+</section>
+
+<p class="note">有問題或想加什麼資訊，回應援站跟我說就好 💙</p>
+</div>
+
+<script>
+function sw(k){document.getElementById('ios').classList.toggle('hide',k!=='ios');document.getElementById('and').classList.toggle('hide',k!=='and');
+  document.getElementById('b-ios').classList.toggle('on',k==='ios');document.getElementById('b-and').classList.toggle('on',k==='and')}
+if(/Android/i.test(navigator.userAgent))sw('and');
+function done(b,ok){var o=b.textContent;b.textContent=ok?'✅ 已複製':'❌ 請手動複製';setTimeout(function(){b.textContent=o},1800)}
+function copyText(t,b){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(function(){done(b,1)},function(){fallback(t,b)})}else fallback(t,b)}
+function fallback(t,b){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();a.setSelectionRange(0,t.length);var ok=false;try{ok=document.execCommand('copy')}catch(e){}document.body.removeChild(a);done(b,ok)}
+function cp(id,b){copyText(document.getElementById(id).textContent,b)}
+var SRC=null;fetch('widget/scriptable.js?v='+Date.now()).then(function(r){return r.text()}).then(function(t){SRC=t});
+function cpScript(b){if(SRC)copyText(SRC,b);else fetch('widget/scriptable.js').then(function(r){return r.text()}).then(function(t){SRC=t;copyText(t,b)})}
+// 預覽卡片用真的資料
+fetch('data.json?v='+Date.now()).then(function(r){return r.json()}).then(function(d){
+  var tp=(d.tour||[]).find(function(t){return t._id==='taipei'});if(tp){
+    var days=Math.ceil((Date.parse(tp.date+'T00:00:00+08:00')-Date.now())/864e5);
+    document.getElementById('pd').textContent=days>0?'D-'+days:'就是今天！';
+    document.getElementById('pc').textContent=tp.city+'場 · '+tp.dateLabel;
+    document.getElementById('pv').textContent=tp.venue+' · '+(tp.status||'')}
+  if(d.news&&d.news[0])document.getElementById('pn').textContent='最新消息　'+d.news[0].title;
+}).catch(function(){});
+</script>
+<script data-goatcounter="https://taeyeonwith1.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
