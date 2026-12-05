@@ -35,7 +35,7 @@
 | `og-image.jpg`、`og-image-fly.jpg` | 分享預覽卡片（1200×630，由 `poster_2.jpg` 裁切＋「To. TAEYEON」字樣）。`<head>` 的 og:image／twitter:image 目前用 `og-image.jpg`（酒紅版）；**11/30 後可把 og:image、twitter:image 改成 `og-image-fly.jpg`**（水藍版，爬蟲看不到 JS，只能手動改） |
 | `manifest.webmanifest` | 加到手機主畫面設定（standalone、`#0d0a0b`，不做離線快取）；圖示 `icon-192.png`、`icon-512.png`、`icon-maskable-512.png`（由 `apple-touch-icon.png` 簽名圖放大，maskable 版內容縮在中央安全區） |
 | `*.webp` | 每張 `p*.jpg`、`cover_2.jpg`、`poster_2.jpg` 都有同名 `.webp`（品質 80；跑馬燈圖寬度上限 900px、背景 1920px）。原 jpg 保留當備援 |
-| `widget.html`、`widget/scriptable.js` | 手機桌面小工具安裝頁（2026-12-05）。iPhone 用 Scriptable 腳本 `widget/scriptable.js`（直接讀 `data.json`：`tour` 的 date/endDate/dateLabel/city/venue/status/_id、`news[].date/title`、`meta.alerts`、`meta.updatedAt`）；Android 用 KWGT 公式讀 `data.json` 的 `.news[0].title`、`.meta.headline`，台北場倒數寫死 2027/4/3。大尺寸小工具最下面一排 4 張隨機跑馬燈照片，讀 `widget/photos.json`（可用編號）＋`widget/thumbs/tNNN.jpg`（240px 正方形縮圖）。**改 data.json 欄位名稱或結構時要一起改這兩個小工具**；只是更新內容不用動。 |
+| `widget.html`、`widget/loader.js`、`widget/scriptable.js` | 手機桌面小工具安裝頁（2026-12-05）。使用者貼進 Scriptable 的是 `widget/loader.js`（每次執行抓最新的 `widget/scriptable.js`），所以改 `scriptable.js` 推上去就會自動生效，不用叫使用者重貼。iPhone 用 Scriptable 腳本 `widget/scriptable.js`（直接讀 `data.json`：`tour` 的 date/endDate/dateLabel/city/venue/status/_id、`news[].date/title`、`meta.alerts`、`meta.updatedAt`）；Android 用 KWGT 公式讀 `data.json` 的 `.news[0].title`、`.meta.headline`，台北場倒數寫死 2027/4/3。大尺寸小工具最下面一排 4 張隨機跑馬燈照片，讀 `widget/photos.json`（可用編號）＋`widget/thumbs/tNNN.jpg`（240px 正方形縮圖）。**改 data.json 欄位名稱或結構時要一起改這兩個小工具**；只是更新內容不用動。 |
 | `unspecial.ics` | 11/30《Unspecial》回歸的行事曆提醒（前一天、前一小時） |
 
 ## 網站各區塊（由上到下）
