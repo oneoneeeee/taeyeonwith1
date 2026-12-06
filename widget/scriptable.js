@@ -44,7 +44,7 @@ function txt(stack, s, size, color, opts = {}) {
 }
 function script(stack, s, size) {
   const t = stack.addText(s);
-  t.font = new Font("SnellRoundhand-Bold", size);
+  t.font = new Font("BodoniSvtyTwoITCTT-BookIta", size); // 跟網站標題一樣的 Bodoni 雜誌字（斜體）
   t.textColor = WHITE;
   t.lineLimit = 1;
   return t;
@@ -132,7 +132,7 @@ async function build() {
 
   // 標題列
   const head = w.addStack(); head.centerAlignContent();
-  script(head, "To. TAEYEON", fam === "small" ? 17 : 20);
+  script(head, "To. TAEYEON", fam === "small" ? 17 : 21);
   head.addSpacer();
   txt(head, "F.L.Y.", 11, CYAN, { bold: true });
   w.addSpacer(fam === "small" ? 4 : 6);
