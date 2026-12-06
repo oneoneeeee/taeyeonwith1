@@ -3,6 +3,24 @@
 // 小工具「參數（Parameter）」可填城市，倒數就換成那一場：seoul 首爾、macau 澳門、bangkok 曼谷、hongkong 香港、taipei 台北、tokyo 東京。不填＝台北。
 // 尺寸：小、中、大都可以。點小工具會打開應援站。
 
+// ---- 自動更新：不管貼的是哪一版，都先抓網站上最新的程式來跑 ----
+let ranLatest = false;
+if (!globalThis.__tyLatest) {
+  globalThis.__tyLatest = true;
+  let latest = null;
+  try {
+    const r = new Request("https://oneoneeeee.github.io/taeyeonwith1/widget/scriptable.js?t=" + Date.now());
+    r.timeoutInterval = 15;
+    latest = await r.loadString();
+    if (!/ListWidget/.test(latest)) latest = null;
+  } catch (e) {}
+  if (latest) {
+    const AsyncFunction = Object.getPrototypeOf(async function () {}).constructor;
+    await new AsyncFunction(latest)();
+    ranLatest = true;
+  }
+}
+
 const SITE = "https://oneoneeeee.github.io/taeyeonwith1/";
 const TZ = { seoul: "+09:00", tokyo: "+09:00", bangkok: "+07:00" }; // 其他城市 +08:00
 const CYAN = new Color("#7fe3f0");
@@ -180,7 +198,9 @@ async function build() {
   return w;
 }
 
-const widget = await build();
-if (config.runsInWidget) Script.setWidget(widget);
-else await widget.presentLarge();
-Script.complete();
+if (!ranLatest) {
+  const widget = await build();
+  if (config.runsInWidget) Script.setWidget(widget);
+  else await widget.presentLarge();
+  Script.complete();
+}

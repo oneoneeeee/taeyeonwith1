@@ -15,6 +15,7 @@ try {
 }
 if (code) {
   const AsyncFunction = Object.getPrototypeOf(async function () {}).constructor;
+  globalThis.__tyLatest = true;
   await new AsyncFunction(code)();
 } else {
   const w = new ListWidget();
