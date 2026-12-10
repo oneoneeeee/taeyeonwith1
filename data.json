@@ -14,14 +14,20 @@
     "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60417219/%E5%A4%AA%E5%A6%8Dtaeyeon%E6%BC%94%E5%94%B1%E6%9C%832027-%E6%BE%B3%E9%96%80%E9%96%8B2%E5%A0%B4%E9%96%80%E7%A5%A8%E5%84%AA%E5%85%88%E5%85%AC%E5%94%AE%E6%94%BB%E7%95%A5-%E5%BA%A7%E4%BD%8D%E8%A1%A8-%E9%80%A3%E7%B5%90"
    },
    {
+    "level": "warn",
+    "when": "1/9–1/10",
+    "text": "曼谷場（2/27 Impact Arena）：1/9（六）13:00–19:00 泰妍官方會員 GL 預購、1/10（日）13:00 公開發售（台灣時間），平台 Thaiticketmajor。票價 THB 6,700（SoSpecial 站位套票）／6,300／5,900／4,600／3,900／2,900。",
+    "url": "https://mgronline.com/entertainment/detail/9690000116141"
+   },
+   {
     "level": "",
     "text": "《Unspecial》黑膠 LP 版預購中，2027/1/6 發行（和 11/30 的一般實體專輯分開販售）。",
     "url": "https://www.koreajoongangdaily.com/entertainment/girls-generations-taeyeon-to-release-vinyl-edition-of-upcoming-album/12989828",
     "when": "~2027/1/6"
    }
   ],
-  "headline": "澳門場今天（12/9）中午會員預購、12/10 中午公開發售（MOP 899–2,099）；首爾場三場已售罄，F.L.Y. 台北大巨蛋 2027/4/3 售票資訊仍待遠雄創藝公布。",
-  "updatedAt": "2026-12-09"
+  "headline": "澳門場今天（12/10）中午12點公開發售；曼谷場售票公布：1/9 GL 會員預購、1/10 公開發售（Thaiticketmajor）。F.L.Y. 台北大巨蛋 2027/4/3 售票資訊仍待遠雄創藝公布。",
+  "updatedAt": "2026-12-10"
  },
  "tour": [
   {
@@ -364,105 +370,166 @@
    "city": "曼谷",
    "date": "2027-02-27",
    "dateLabel": "2/27",
-   "status": "即將登場",
+   "status": "1/10 開賣",
    "venue": "Impact Arena",
    "_id": "bangkok",
    "guide": {
+    "url": "https://mgronline.com/entertainment/detail/9690000116141",
     "zh": {
      "rows": [
       [
        "售票平台",
-       ""
+       "Thaiticketmajor"
       ],
       [
-       "開賣時間",
-       ""
+       "會員預購",
+       "1/9（六）13:00–19:00（台灣時間，GL 會員）"
+      ],
+      [
+       "公開發售",
+       "1/10（日）13:00（台灣時間）"
+      ],
+      [
+       "開演時間",
+       "2/27 19:00（台灣時間；當地 18:00）"
       ],
       [
        "票價",
-       ""
+       "THB 6,700（SoSpecial 套票・站位）／6,300／5,900／4,600／3,900／2,900"
       ]
-     ]
+     ],
+     "now": "曼谷場售票公布：主辦 iMe Thailand，1/9 下午1點起泰妍官方會員 GL 預購、1/10 下午1點公開發售（台灣時間），都在 Thaiticketmajor。票價 THB 2,900–6,700（6,700 是 SoSpecial 站位套票）。",
+     "remind": "1/9（六）13:00 GL 會員預購、1/10（日）13:00 公開發售（台灣時間）"
     },
     "hk": {
      "rows": [
       [
        "售票平台",
-       ""
+       "Thaiticketmajor"
       ],
       [
-       "開售時間",
-       ""
+       "會員預購",
+       "1/9（六）13:00–19:00（香港時間，GL 會員）"
+      ],
+      [
+       "公開發售",
+       "1/10（日）13:00（香港時間）"
+      ],
+      [
+       "開騷時間",
+       "2/27 19:00（香港時間；當地 18:00）"
       ],
       [
        "票價",
-       ""
+       "THB 6,700（SoSpecial 套票・站位）／6,300／5,900／4,600／3,900／2,900"
       ]
-     ]
+     ],
+     "now": "曼谷場售票公佈：主辦 iMe Thailand，1/9 下晝1點起泰妍官方會員 GL 預購、1/10 下晝1點公開發售（香港時間），全部喺 Thaiticketmajor。票價 THB 2,900–6,700（6,700 係 SoSpecial 企位套票）。",
+     "remind": "1/9（六）13:00 GL 會員預購、1/10（日）13:00 公開發售（香港時間）"
     },
     "ko": {
      "rows": [
       [
        "예매처",
-       ""
+       "Thaiticketmajor"
       ],
       [
-       "예매 오픈",
-       ""
+       "팬클럽 선예매",
+       "1/9(토) 14:00–20:00 (한국 시간, GL 멤버십)"
+      ],
+      [
+       "일반 예매",
+       "1/10(일) 14:00 (한국 시간)"
+      ],
+      [
+       "공연 시간",
+       "2/27 20:00 (한국 시간, 현지 18:00)"
       ],
       [
        "티켓 가격",
-       ""
+       "THB 6,700(SoSpecial 패키지·스탠딩) / 6,300 / 5,900 / 4,600 / 3,900 / 2,900"
       ]
-     ]
+     ],
+     "now": "방콕 공연 예매 일정이 나왔어요. 주최는 iMe Thailand, 1/9 오후 2시 공식 멤버십 GL 선예매, 1/10 오후 2시 일반 예매(한국 시간)이고 모두 Thaiticketmajor에서 진행돼요. 가격은 THB 2,900~6,700(6,700은 SoSpecial 스탠딩 패키지)예요.",
+     "remind": "1/9(토) 14:00 GL 선예매, 1/10(일) 14:00 일반 예매 (한국 시간)"
     },
     "ja": {
      "rows": [
       [
        "プレイガイド",
-       ""
+       "Thaiticketmajor"
       ],
       [
-       "発売日",
-       ""
+       "ファンクラブ先行",
+       "1/9（土）14:00〜20:00（日本時間、GL会員）"
+      ],
+      [
+       "一般発売",
+       "1/10（日）14:00（日本時間）"
+      ],
+      [
+       "開演時間",
+       "2/27 20:00（日本時間、現地18:00）"
       ],
       [
        "チケット料金",
-       ""
+       "THB 6,700（SoSpecialパッケージ・スタンディング）／6,300／5,900／4,600／3,900／2,900"
       ]
-     ]
+     ],
+     "now": "バンコク公演のチケット情報が発表。主催は iMe Thailand で、1/9 14時から公式メンバーシップGL先行、1/10 14時に一般発売（日本時間）、いずれも Thaiticketmajor。料金は THB 2,900〜6,700（6,700はSoSpecialスタンディングパッケージ）です。",
+     "remind": "1/9（土）14:00 GL先行、1/10（日）14:00 一般発売（日本時間）"
     },
     "th": {
      "rows": [
       [
        "ช่องทางขายบัตร",
-       ""
+       "Thaiticketmajor"
       ],
       [
-       "วันเปิดขาย",
-       ""
+       "พรีเซลสมาชิก",
+       "ส. 9 ม.ค. 12:00–18:00 (เวลาไทย, สมาชิก GL)"
+      ],
+      [
+       "ขายทั่วไป",
+       "อา. 10 ม.ค. 12:00 (เวลาไทย)"
+      ],
+      [
+       "เวลาแสดง",
+       "27 ก.พ. 18:00 (เวลาไทย)"
       ],
       [
        "ราคาบัตร",
-       ""
+       "6,700 บาท (แพ็กเกจ SoSpecial บัตรยืน) / 6,300 / 5,900 / 4,600 / 3,900 / 2,900"
       ]
-     ]
+     ],
+     "now": "ประกาศรายละเอียดบัตรรอบกรุงเทพฯ แล้ว ผู้จัดคือ iMe Thailand พรีเซลสมาชิก GL วันเสาร์ที่ 9 ม.ค. 12:00–18:00 และขายทั่วไปวันอาทิตย์ที่ 10 ม.ค. 12:00 (เวลาไทย) ทาง Thaiticketmajor ราคา 2,900–6,700 บาท (6,700 คือแพ็กเกจ SoSpecial บัตรยืน)",
+     "remind": "ส. 9 ม.ค. 12:00 พรีเซล GL, อา. 10 ม.ค. 12:00 ขายทั่วไป (เวลาไทย)"
     },
     "en": {
      "rows": [
       [
        "Ticketing",
-       ""
+       "Thaiticketmajor"
       ],
       [
-       "On sale",
-       ""
+       "Membership presale",
+       "Sat Jan 9, 12:00–18:00 ICT (GMT+7), GL members"
+      ],
+      [
+       "General sale",
+       "Sun Jan 10, 12:00 ICT"
+      ],
+      [
+       "Show time",
+       "Feb 27, 18:00 ICT"
       ],
       [
        "Prices",
-       ""
+       "THB 6,700 (SoSpecial package, standing) / 6,300 / 5,900 / 4,600 / 3,900 / 2,900"
       ]
-     ]
+     ],
+     "now": "Bangkok ticketing is out: promoter iMe Thailand, GL membership presale Sat Jan 9 12:00–18:00 and general sale Sun Jan 10 12:00 (ICT), both on Thaiticketmajor. Prices THB 2,900–6,700 (6,700 is the SoSpecial standing package).",
+     "remind": "GL presale Jan 9 12:00, general sale Jan 10 12:00 (ICT, GMT+7)"
     }
    }
   },
@@ -736,6 +803,32 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-09",
+   "category": "ticket",
+   "title": "F.L.Y. 曼谷場售票公布：1/9 GL 會員預購、1/10 公開發售",
+   "summary": "泰國主辦 iMe Thailand 公布 2/27 曼谷 Impact Arena 場售票：1/9 中午到傍晚 6 點（泰國時間）開放泰妍官方會員 GL 預購，1/10 中午公開發售，都在 Thaiticketmajor；換算台灣時間各晚一小時。票價分六級 THB 2,900–6,700，最高的是含站位的 SoSpecial 套票。",
+   "source": "MGR Online、Matichon",
+   "url": "https://mgronline.com/entertainment/detail/9690000116141",
+   "tr": {
+    "ko": {
+     "title": "F.L.Y. 방콕 공연 예매 공개: 1/9 GL 선예매, 1/10 일반 예매",
+     "summary": "태국 주최사 iMe Thailand가 2/27 방콕 임팩트 아레나 공연 예매 일정을 발표했어요. 1/9 오후 2시~8시(한국 시간) 공식 멤버십 GL 선예매, 1/10 오후 2시 일반 예매로 모두 Thaiticketmajor에서 진행돼요. 가격은 6단계로 THB 2,900~6,700이고, 가장 비싼 건 스탠딩이 포함된 SoSpecial 패키지예요."
+    },
+    "ja": {
+     "title": "F.L.Y. バンコク公演のチケット発売決定：1/9 GL先行、1/10 一般発売",
+     "summary": "タイの主催 iMe Thailand が、2/27 バンコク・インパクトアリーナ公演のチケット情報を発表。1/9 14〜20時（日本時間）に公式メンバーシップGL先行、1/10 14時に一般発売で、いずれも Thaiticketmajor。料金は6段階で THB 2,900〜6,700、最高額はスタンディング付きの SoSpecial パッケージです。"
+    },
+    "th": {
+     "title": "เปิดรายละเอียดบัตร F.L.Y. in Bangkok: พรีเซล GL 9 ม.ค. ขายทั่วไป 10 ม.ค.",
+     "summary": "iMe Thailand ประกาศขายบัตรคอนเสิร์ตแทยอน 27 ก.พ. ที่อิมแพ็ค อารีน่า พรีเซลสมาชิก GL วันเสาร์ที่ 9 ม.ค. 12:00–18:00 และขายทั่วไปวันอาทิตย์ที่ 10 ม.ค. 12:00 (เวลาไทย) ทาง Thaiticketmajor ราคา 6 ระดับ 2,900–6,700 บาท โดยราคาสูงสุดคือแพ็กเกจ SoSpecial บัตรยืน"
+    },
+    "en": {
+     "title": "F.L.Y. in Bangkok ticketing: GL presale Jan 9, general sale Jan 10",
+     "summary": "Thai promoter iMe Thailand announced ticketing for the Feb 27 show at Impact Arena: GL membership presale on Jan 9 from 14:00 to 20:00 KST, and general sale on Jan 10 at 14:00 KST, both on Thaiticketmajor. Six price tiers run from THB 2,900 to 6,700, the top being the SoSpecial standing package."
+    }
+   }
+  },
   {
    "date": "2026-12-08",
    "category": "tv",
