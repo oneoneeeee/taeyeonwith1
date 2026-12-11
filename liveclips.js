@@ -2,6 +2,9 @@
 //   t = 歌名、a = 所屬專輯（不確定就留空字串）、id = YouTube 影片代碼（網址 watch?v= 後面那串）
 //   b = 一句自己寫的中文介紹（不放歌詞）
 const LIVECLIPS = [
+  {t:"Parachute", a:"Unspecial", id:"bfQBv7pa5tU", b:"正規四輯收錄曲〈Parachute〉的現場版，對著麥克風靜靜唱。"},
+  {t:"In My Head", a:"Unspecial", id:"E39Tr204EcE", b:"正規四輯收錄曲〈In My Head〉的現場版，在白色床鋪間輕鬆演唱。"},
+  {t:"Unspecial", a:"Unspecial", id:"cBb54DSFt9U", b:"正規四輯同名主打的現場版。"},
   {t:"Killing Voice（dingo）", a:"", id:"5ch94AaPZRQ", b:"dingo music 的 Killing Voice，一口氣唱完〈I〉〈11:11〉〈INVU〉等十多首代表曲的完整現場。"},
   {t:"Blur", a:"Letter To Myself", id:"ov3-8gKI80g", b:"〈Blur〉的現場版演唱。"},
   {t:"Disaster", a:"Letter To Myself", id:"GE8wQuR0Frg", b:"〈Disaster〉的現場版演唱。"},
