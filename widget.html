@@ -7,7 +7,7 @@
 <title>To. TAEYEON · 手機桌面小工具</title>
 <link rel="icon" href="favicon.png?v=sig2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Bodoni+Moda:ital,opsz,wght@1,6..96,400&family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap">
 <style>
 :root{--ink:#e6f8fc;--muted:#a5cadb;--cyan:#7fe3f0;--card:rgba(4,26,44,.62);--line:rgba(160,230,245,.2);
   --body:"Noto Sans TC",system-ui,-apple-system,"PingFang TC",sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
@@ -25,7 +25,7 @@ h1{font-family:"Great Vibes","Snell Roundhand",cursive;font-weight:400;font-size
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 18px 8px;margin-bottom:16px}
 .card h2{margin:0 0 6px;font-size:18px}
 .card p{margin:6px 0}
-ol{padding-left:22px;margin:8px 0 12px}
+ol,ul{padding-left:22px;margin:8px 0 12px}
 li{margin:6px 0}
 .note{color:var(--muted);font-size:14px}
 code,.code{font-family:var(--mono);font-size:13px}
@@ -35,7 +35,7 @@ code,.code{font-family:var(--mono);font-size:13px}
 .f{margin:12px 0 4px;font-weight:700}
 .prev{background:linear-gradient(135deg,#064c72,#085e86 55%,#0e6a92);border-radius:22px;padding:14px 16px;max-width:340px;margin:10px 0 14px;box-shadow:0 8px 24px rgba(0,0,0,.3)}
 .prev .t{display:flex;justify-content:space-between;align-items:center}
-.prev .s{font-family:"Great Vibes","Snell Roundhand",cursive;font-size:24px;color:#fff}
+.prev .s{font-family:"Bodoni Moda","Bodoni 72",Didot,serif;font-style:italic;font-size:20px;color:#fff}
 .prev .fly{color:var(--cyan);font-weight:700;font-size:12px}
 .prev .d{font-size:32px;font-weight:800;color:#fff;margin-right:10px}
 .prev .row{display:flex;align-items:flex-end}
@@ -49,7 +49,16 @@ code,.code{font-family:var(--mono);font-size:13px}
 <div class="wrap">
 <a class="back" href="./">← 回到應援站</a>
 <h1>To. TAEYEON</h1>
-<p class="sub">手機桌面小工具：台北場倒數、下一站、最新消息，跟著網站每天自動更新。</p>
+<p class="sub">把泰妍應援站放到手機桌面：F.L.Y. 台北場倒數、下一站、最新消息、重要日期，還有隨機換的照片，跟著網站每天自動更新 💙</p>
+<div class="card intro">
+  <h2>開始前先看 👀</h2>
+  <ul>
+    <li><b>iPhone</b>：需要免費 App「Scriptable」，跟著下面 4 步大約 3 分鐘就好。</li>
+    <li><b>Android</b>：需要免費 App「KWGT」，要自己貼幾行公式，步驟比較多（點下面的 Android 看）。</li>
+    <li>完全免費、不用註冊帳號，程式只會讀這個網站公開的資料。</li>
+    <li>iPhone 版裝好之後，小工具改版也會自動更新，不用重裝。</li>
+  </ul>
+</div>
 
 <div class="tabs"><button id="b-ios" class="on" onclick="sw('ios')">iPhone</button><button id="b-and" onclick="sw('and')">Android</button></div>
 
@@ -156,7 +165,7 @@ code,.code{font-family:var(--mono);font-size:13px}
 </div>
 </section>
 
-<p class="note">有問題或想加什麼資訊，回應援站跟我說就好 💙</p>
+<p class="note">喜歡的話，把這頁分享給其他 SONE 吧 💙</p>
 </div>
 
 <script>

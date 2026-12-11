@@ -288,7 +288,8 @@ ul.tp-chk{list-style:none;padding:0}
 .tp-chk input:checked+span{color:var(--muted);text-decoration:line-through}
 .tp-src{font-size:.76rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 12px;border-top:1px dashed var(--line);padding-top:10px}
 .tp-src a{overflow-wrap:anywhere}
-.tplink{grid-area:tl;font-size:.8rem;font-weight:700;text-decoration:none;justify-self:start;margin-top:4px}
+.tplinks{grid-area:tl;display:flex;flex-wrap:wrap;gap:4px 16px;justify-self:start}
+.tplink{font-size:.8rem;font-weight:700;text-decoration:none;justify-self:start;margin-top:4px}
 .stub{grid-template-areas:"lb cd" "wh cd" "wn cd" "tl cd"}
 #tpcal small{flex-basis:100%}
 .tpgo{display:inline-block;font-size:.74rem;font-weight:700;margin-top:2px;text-decoration:none;white-space:nowrap}
@@ -404,7 +405,7 @@ ul.tp-chk{list-style:none;padding:0}
       <div class="days mono" id="days">—</div>
       <div class="where" id="where">台北大巨蛋</div>
       <div class="note mono" id="when"></div>
-      <a class="tplink" href="#taipei" data-i18n="tpLink">台北場專區 →</a>
+      <div class="tplinks"><a class="tplink" href="#taipei" data-i18n="tpLink">台北場專區 →</a><a class="tplink" href="widget.html" data-i18n="wdgLink">📱 桌面小工具 →</a></div>
     </div>
   </div>
 
@@ -633,6 +634,7 @@ if(document.documentElement.getAttribute("data-theme")==="fly")Object.assign(S.z
 /* 新功能的多語系字串：今天聽什麼、找影片、台北場專區連結 */
 Object.assign(S.zh,{rand:"🎲 今天聽什麼",srchAria:"搜尋影片",srchPh:"找影片：歌名、系列…（中／韓／英都可以）",srchNone:"找不到，換個關鍵字試試",tpLink:"台北場專區 →"});
 Object.assign(S.hk,{rand:"🎲 今日聽乜好",srchAria:"搜尋影片",srchPh:"搵影片：歌名、系列…（中／韓／英都得）",srchNone:"搵唔到，換個關鍵字試吓",tpLink:"台北場專區 →"});
+Object.assign(S.zh,{wdgLink:"📱 桌面小工具 →"});Object.assign(S.hk,{wdgLink:"📱 桌面小工具 →"});Object.assign(S.ko,{wdgLink:"📱 홈 화면 위젯 →"});Object.assign(S.ja,{wdgLink:"📱 ホーム画面ウィジェット →"});Object.assign(S.th,{wdgLink:"📱 วิดเจ็ตหน้าจอโฮม →"});Object.assign(S.en,{wdgLink:"📱 Home screen widget →"});
 Object.assign(S.ko,{rand:"🎲 오늘 뭐 듣지?",srchAria:"영상 검색",srchPh:"영상 검색: 곡명, 시리즈… (한/중/영)",srchNone:"결과가 없어요. 다른 키워드로 찾아보세요",tpLink:"타이베이 공연 안내 →"});
 Object.assign(S.th,{rand:"🎲 วันนี้ฟังเพลงไหนดี",srchAria:"ค้นหาวิดีโอ",srchPh:"ค้นหาวิดีโอ: ชื่อเพลง ซีรีส์…",srchNone:"ไม่พบผลลัพธ์ ลองคำค้นอื่นดูนะ",tpLink:"ข้อมูลรอบไทเป →"});
 Object.assign(S.ja,{rand:"🎲 今日なに聴く？",srchAria:"動画を検索",srchPh:"動画を検索：曲名、シリーズ…（日中韓英OK）",srchNone:"見つかりませんでした。別のキーワードで試してみてね",tpLink:"台北公演ページ →"});
