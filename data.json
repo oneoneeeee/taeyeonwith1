@@ -9,12 +9,6 @@
    },
    {
     "level": "warn",
-    "when": "12/9–12/10",
-    "text": "澳門場（1/30–31 Galaxy Arena）：12/9（三）中午12:00–18:59 泰妍官方會員 GL／S♡NE 在 Fantopia、大麥網優先購票，12/10（四）中午12:00 公開發售（銀河票務、Fantopia、大麥網；台灣、澳門同時區）。票價 MOP 2,099（企位）／1,999／1,699／1,399／1,099／899。",
-    "url": "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60417219/%E5%A4%AA%E5%A6%8Dtaeyeon%E6%BC%94%E5%94%B1%E6%9C%832027-%E6%BE%B3%E9%96%80%E9%96%8B2%E5%A0%B4%E9%96%80%E7%A5%A8%E5%84%AA%E5%85%88%E5%85%AC%E5%94%AE%E6%94%BB%E7%95%A5-%E5%BA%A7%E4%BD%8D%E8%A1%A8-%E9%80%A3%E7%B5%90"
-   },
-   {
-    "level": "warn",
     "when": "1/9–1/10",
     "text": "曼谷場（2/27 Impact Arena）：1/9（六）13:00–19:00 泰妍官方會員 GL 預購、1/10（日）13:00 公開發售（台灣時間），平台 Thaiticketmajor。票價 THB 6,700（SoSpecial 站位套票）／6,300／5,900／4,600／3,900／2,900。",
     "url": "https://mgronline.com/entertainment/detail/9690000116141"
@@ -26,8 +20,8 @@
     "when": "~2027/1/6"
    }
   ],
-  "headline": "澳門場今天（12/10）中午12點公開發售；曼谷場售票公布：1/9 GL 會員預購、1/10 公開發售（Thaiticketmajor）。F.L.Y. 台北大巨蛋 2027/4/3 售票資訊仍待遠雄創藝公布。",
-  "updatedAt": "2026-12-10"
+  "headline": "曼谷場 1/9 GL 會員預購、1/10 公開發售（Thaiticketmajor）；澳門場已開賣。F.L.Y. 台北大巨蛋 2027/4/3 售票資訊仍待遠雄創藝公布。",
+  "updatedAt": "2026-12-11"
  },
  "tour": [
   {
@@ -203,7 +197,7 @@
    "date": "2027-01-30",
    "dateLabel": "1/30–31",
    "endDate": "2027-01-31",
-   "status": "12/10 開賣",
+   "status": "售票中",
    "venue": "Galaxy Arena",
    "_id": "macau",
    "guide": {
