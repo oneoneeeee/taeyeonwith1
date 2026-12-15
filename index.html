@@ -452,7 +452,8 @@ ul.tp-chk{list-style:none;padding:0}
       <div class="remind-b"><a class="rbtn" href="unspecial.ics">加入 iPhone 行事曆</a><a class="rbtn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E6%B3%B0%E5%A6%8D%E3%80%8AUnspecial%E3%80%8B%E5%9B%9E%E6%AD%B8%20%F0%9F%8E%A7&dates=20261130T090000Z/20261130T100000Z&details=%E7%AC%AC%E5%9B%9B%E5%BC%B5%E6%AD%A3%E8%A6%8F%E5%B0%88%E8%BC%AF%E3%80%8AUnspecial%E3%80%8B%E4%BB%8A%E5%A4%A9%E7%99%BC%E8%A1%8C%EF%BC%81%0Ahttps%3A%2F%2Foneoneeeee.github.io%2Ftaeyeonwith1%2F" target="_blank" rel="noopener">加入 Google 日曆</a></div>
     </div>
     <div class="remind fly-only" id="flyremind">
-      <div class="remind-t" id="frbox"><b>🎫 台北場售票提醒</b><span>2027/4/3（六）台北大巨蛋</span><small>售票時間公布後會放在這裡，可一鍵加入行事曆</small></div>
+      <div class="remind-t" id="frbox"><b>🎫 台北場售票提醒</b><span>會員預購 12/26（六）12:00・全面開賣 12/27（日）12:00</span><small>拓元售票。官方會員要先在 12/19（六）11:59 前完成優先購票登記；加入行事曆會在前一天和前一小時提醒你</small></div>
+      <div class="remind-b" id="frcal" hidden></div>
     </div>
     <div class="tpcard" id="taipei" tabindex="-1" aria-labelledby="tp-h">
       <div class="tp-h"><b id="tp-h">🎫 F.L.Y. 台北場</b><span id="tpwhen">2027/4/3（六）· 台北大巨蛋</span><small>主辦：遠雄創藝｜還沒公布的寫「待公布」，主辦公告後會更新在這裡</small></div>
@@ -952,10 +953,10 @@ const WD="日一二三四五六";
 function tpTime(v){const m=/^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}))?/.exec(v||"");if(!m)return v||"";const d=new Date(+m[1],m[2]-1,+m[3]);
   return `${+m[1]}/${+m[2]}/${+m[3]}（${WD[d.getDay()]}）`+(m[4]?` ${m[4]}:${m[5]}`:"")}
 function icsUtc(t){return new Date(t).toISOString().replace(/[-:]/g,"").replace(/\.\d{3}/,"")}
-function tpCal(onsale){const t=Date.parse(onsale);if(!/T\d{2}:\d{2}/.test(onsale||"")||isNaN(t))return null;
-  const s=icsUtc(t),e=icsUtc(t+3600000),site="https://oneoneeeee.github.io/taeyeonwith1/#taipei",title="泰妍 F.L.Y. 台北場開賣 🎫",desc="TAEYEON CONCERT F.L.Y. 2027/4/3 台北大巨蛋開賣！記得只在官方售票管道購票。";
-  const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//To. TAEYEON//EN","CALSCALE:GREGORIAN","METHOD:PUBLISH","BEGIN:VEVENT","UID:taeyeon-fly-taipei-onsale-"+s+"@oneoneeeee.github.io","DTSTAMP:"+icsUtc(Date.now()),"DTSTART:"+s,"DTEND:"+e,"SUMMARY:"+title,"DESCRIPTION:"+desc+"\\n"+site,"URL:"+site,
-    "BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:明天台北場開賣！先登入、確認付款方式","TRIGGER:-P1D","END:VALARM","BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:再一小時台北場開賣！","TRIGGER:-PT1H","END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n");
+function tpCal(onsale,pre){const t=Date.parse(onsale);if(!/T\d{2}:\d{2}/.test(onsale||"")||isNaN(t))return null;
+  const k=pre?"預購":"開賣",s=icsUtc(t),e=icsUtc(t+3600000),site="https://oneoneeeee.github.io/taeyeonwith1/#taipei",title="泰妍 F.L.Y. 台北場"+(pre?"會員預購":"開賣")+" 🎫",desc="TAEYEON CONCERT F.L.Y. 2027/4/3 台北大巨蛋"+(pre?"官方會員預購":"開賣")+"！記得只在官方售票管道購票。";
+  const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//To. TAEYEON//EN","CALSCALE:GREGORIAN","METHOD:PUBLISH","BEGIN:VEVENT","UID:taeyeon-fly-taipei-"+(pre?"presale":"onsale")+"-"+s+"@oneoneeeee.github.io","DTSTAMP:"+icsUtc(Date.now()),"DTSTART:"+s,"DTEND:"+e,"SUMMARY:"+title,"DESCRIPTION:"+desc+"\\n"+site,"URL:"+site,
+    "BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:明天台北場"+k+"！先登入、確認付款方式","TRIGGER:-P1D","END:VALARM","BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:再一小時台北場"+k+"！","TRIGGER:-PT1H","END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n");
   return{ics:"data:text/calendar;charset=utf-8,"+encodeURIComponent(ics),g:"https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(title)+"&dates="+s+"/"+e+"&details="+encodeURIComponent(desc+"\n"+site)}}
 const TP_CHK=[["acct",p=>"先註冊售票平台帳號（"+(p||"平台公布後更新")+"），完成手機與實名認證"],["pay",()=>"確認付款方式：信用卡額度、平台支援的卡別"],["gl",()=>"想搶會員預購：確認泰妍官方會員（GL）資格與預購規則，以主辦公告為準"],["net",()=>"開賣前準備穩定網路，提早登入、對好時間"],["news",()=>"追蹤主辦遠雄創藝與官方公告，留意售票時間、規則有沒有變"],["safe",()=>"只在官方售票管道買票，小心私下轉售和詐騙，不給別人帳號密碼"]];
 function tpChecked(){try{return JSON.parse(localStorage.getItem("ty-tpchk")||"[]")}catch(e){return[]}}
@@ -966,8 +967,9 @@ function renderTaipei(D){
   $("tpinfo").replaceChildren(...rows.map(([k,v])=>{const d=el("div");const dd=el("dd",v?"":"tba",v||tba);d.append(el("dt",null,k),dd);return d}));
   const al=((D&&D.meta&&D.meta.alerts)||[]).find(a=>/台北/.test(a.text||"")&&/售票|預購|開賣|票價/.test(a.text||""));const now=$("tpnow");
   if(al){now.replaceChildren(el("b",null,"最新狀況"+(al.when?"（"+al.when+"）":"")+"："),document.createTextNode(al.text||""));const u=safeUrl(al.url);if(u){const a=el("a",null,"來源 ↗");a.href=u;a.target="_blank";a.rel="noopener";now.append(a)}now.hidden=false}else now.hidden=true;
-  const c=tpCal(tk.onsale),box=$("tpcal");
-  if(c){const a=el("a","rbtn","加入 iPhone 行事曆");a.href=c.ics;a.download="taeyeon-fly-taipei-onsale.ics";const g=el("a","rbtn ghost","加入 Google 日曆");g.href=c.g;g.target="_blank";g.rel="noopener";box.replaceChildren(el("small","note","開賣前一天、前一小時提醒你"),a,g);box.hidden=false}else{box.replaceChildren();box.hidden=true}
+  const cs=[[tpCal(tk.presale,1),"預購","presale"],[tpCal(tk.onsale),"開賣","onsale"]].filter(x=>x[0]),two=cs.length>1;
+  const btns=()=>cs.flatMap(([c,k,f])=>{const a=el("a","rbtn",(two?k+"・":"")+"加入 iPhone 行事曆");a.href=c.ics;a.download="taeyeon-fly-taipei-"+f+".ics";const g=el("a","rbtn ghost",(two?k+"・":"")+"加入 Google 日曆");g.href=c.g;g.target="_blank";g.rel="noopener";return[a,g]});
+  [["tpcal",1],["frcal",0]].forEach(([id,n])=>{const box=$(id);if(cs.length){box.replaceChildren(...(n?[el("small","note",(two?"預購、開賣":"開賣")+"前一天、前一小時提醒你")]:[]),...btns());box.hidden=false}else{box.replaceChildren();box.hidden=true}});
   const done=tpChecked();$("tpchk").replaceChildren(...TP_CHK.map(([id,f])=>{const li=el("li"),lb=el("label"),cb=document.createElement("input");cb.type="checkbox";cb.checked=done.includes(id);
     cb.onchange=()=>{const s=new Set(tpChecked());cb.checked?s.add(id):s.delete(id);try{localStorage.setItem("ty-tpchk",JSON.stringify([...s]))}catch(e){}};lb.append(cb,el("span",null,f(tk.platform)));li.append(lb);return li}))}
 renderTaipei(null);
@@ -982,8 +984,9 @@ function renderStop(){
   const isTp=city==="taipei",s=tourData.find(x=>x._id===city),g=stGuide(s),cn=cityName(city);
   $("taipei").hidden=!isTp&&!tpForce;$("stopcard").hidden=isTp||!s;
   const fr=$("frbox");
+  $("frcal").hidden=!isTp||!$("frcal").childElementCount;
   if(isTp&&(lang==="zh"||lang==="hk"))fr.innerHTML=FR0;
-  else fr.replaceChildren(el("b",null,"🎫 "+T("stRemind")(cn)),el("span",null,s?stRange(s)+" · "+venueName(s.venue||""):""),el("small",null,(!isTp&&g&&g.remind)||T("stRemindNote")));
+  else fr.replaceChildren(el("b",null,"🎫 "+T("stRemind")(cn)),el("span",null,s?stRange(s)+" · "+venueName(s.venue||""):""),el("small",null,(g&&g.remind)||T("stRemindNote")));
   fr.lang=LANGS[lang];
   if(isTp||!s)return;
   const sc=$("stopcard");sc.lang=LANGS[lang];
