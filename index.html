@@ -952,12 +952,13 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("srch").hidden)s
 const WD="日一二三四五六";
 function tpTime(v){const m=/^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}))?/.exec(v||"");if(!m)return v||"";const d=new Date(+m[1],m[2]-1,+m[3]);
   return `${+m[1]}/${+m[2]}/${+m[3]}（${WD[d.getDay()]}）`+(m[4]?` ${m[4]}:${m[5]}`:"")}
+function tpLoc(t){return new Date(t+8*3600000).toISOString().replace(/[-:]/g,"").replace(/\.\d{3}Z/,"")}
 function icsUtc(t){return new Date(t).toISOString().replace(/[-:]/g,"").replace(/\.\d{3}/,"")}
 function tpCal(onsale,pre){const t=Date.parse(onsale);if(!/T\d{2}:\d{2}/.test(onsale||"")||isNaN(t))return null;
   const k=pre?"預購":"開賣",s=icsUtc(t),e=icsUtc(t+3600000),site="https://tixcraft.com/activity/detail/27_taeyeon",title="泰妍 F.L.Y. 台北場"+(pre?"會員預購":"開賣")+" 🎫",desc="TAEYEON CONCERT F.L.Y. 2027/4/3 台北大巨蛋"+(pre?"官方會員預購":"開賣")+"！記得只在官方售票管道購票。";
   const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//To. TAEYEON//EN","CALSCALE:GREGORIAN","METHOD:PUBLISH","BEGIN:VEVENT","UID:taeyeon-fly-taipei-"+(pre?"presale":"onsale")+"-"+s+"@oneoneeeee.github.io","DTSTAMP:"+icsUtc(Date.now()),"DTSTART:"+s,"DTEND:"+e,"SUMMARY:"+title,"DESCRIPTION:"+desc+"\\n"+site,"URL:"+site,
     "BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:明天台北場"+k+"！先登入、確認付款方式","TRIGGER:-P1D","END:VALARM","BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:再一小時台北場"+k+"！","TRIGGER:-PT1H","END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n");
-  return{ics:"data:text/calendar;charset=utf-8,"+encodeURIComponent(ics),g:"https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(title)+"&dates="+s+"/"+e+"&details="+encodeURIComponent(desc+"\n"+site)}}
+  return{ics:"data:text/calendar;charset=utf-8,"+encodeURIComponent(ics),g:"https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(title)+"&dates="+tpLoc(t)+"/"+tpLoc(t+3600000)+"&ctz=Asia%2FTaipei&details="+encodeURIComponent(desc+"\n"+site)}}
 const TP_CHK=[["acct",p=>"先註冊售票平台帳號（"+(p||"平台公布後更新")+"），完成手機與實名認證"],["pay",()=>"確認付款方式：信用卡額度、平台支援的卡別"],["gl",()=>"想搶會員預購：確認泰妍官方會員（GL）資格與預購規則，以主辦公告為準"],["net",()=>"開賣前準備穩定網路，提早登入、對好時間"],["news",()=>"追蹤主辦遠雄創藝與官方公告，留意售票時間、規則有沒有變"],["safe",()=>"只在官方售票管道買票，小心私下轉售和詐騙，不給別人帳號密碼"]];
 function tpChecked(){try{return JSON.parse(localStorage.getItem("ty-tpchk")||"[]")}catch(e){return[]}}
 function renderTaipei(D){
