@@ -970,7 +970,7 @@ function renderTaipei(D){
   if(al){now.replaceChildren(el("b",null,"最新狀況"+(al.when?"（"+al.when+"）":"")+"："),document.createTextNode(al.text||""));const u=safeUrl(al.url);if(u){const a=el("a",null,"來源 ↗");a.href=u;a.target="_blank";a.rel="noopener";now.append(a)}now.hidden=false}else now.hidden=true;
   const cs=[[tpCal(tk.presale,1),"預購","presale"],[tpCal(tk.onsale),"開賣","onsale"]].filter(x=>x[0]),two=cs.length>1;
   const lbl={presale:"會員預購 "+tpTime(tk.presale||"").replace(/^\d{4}\//,""),onsale:"全面開賣 "+tpTime(tk.onsale||"").replace(/^\d{4}\//,"")};
-  const btns=()=>cs.flatMap(([c,k,f])=>{const a=el("a","rbtn","iPhone 行事曆");a.href="taipei-"+f+".ics";a.setAttribute("aria-label",k+"：加入 iPhone 行事曆");const g=el("a","rbtn ghost","Google 日曆");g.href=c.g;g.target="_blank";g.rel="noopener";g.setAttribute("aria-label",k+"：加入 Google 日曆");return[el("span","cal-k","📅 "+lbl[f]),a,g]});
+  const btns=()=>cs.flatMap(([c,k,f])=>{const a=el("a","rbtn","iPhone 行事曆");a.href="taipei-"+f+".ics?v=tz2";a.setAttribute("aria-label",k+"：加入 iPhone 行事曆");const g=el("a","rbtn ghost","Google 日曆");g.href=c.g;g.target="_blank";g.rel="noopener";g.setAttribute("aria-label",k+"：加入 Google 日曆");return[el("span","cal-k","📅 "+lbl[f]),a,g]});
   const box=$("frcal");if(cs.length){box.replaceChildren(...btns());box.hidden=false}else{box.replaceChildren();box.hidden=true}
   const done=tpChecked();$("tpchk").replaceChildren(...TP_CHK.map(([id,f])=>{const li=el("li"),lb=el("label"),cb=document.createElement("input");cb.type="checkbox";cb.checked=done.includes(id);
     cb.onchange=()=>{const s=new Set(tpChecked());cb.checked?s.add(id):s.delete(id);try{localStorage.setItem("ty-tpchk",JSON.stringify([...s]))}catch(e){}};lb.append(cb,el("span",null,f(tk.platform)));li.append(lb);return li}))}
