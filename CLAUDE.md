@@ -103,7 +103,7 @@ classic：紅黑專輯風（`--rose` 紅、深色布紋背景）；fly：水下�
 - 計數程式在 `index.html`（和 `mv.html`）的 `</body>` 前：`<script data-goatcounter="https://taeyeonwith1.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>`，**不要刪掉**。
 
 ## 待辦
-- ✅ 2026-12-15 台北場售票已公布並填好：taipei `ticket`（presale、onsale 都是 ISO，各自產生行事曆按鈕，台北場專區 `#tpcal` 和 `#flyremind` 裡的 `#frcal` 都會出現）；`#flyremind` 中文文字寫在 `index.html` 的 `#frbox`，日期有變要手動改；taipei 也有 `guide`（其他語言的台北售票提醒小字讀 `guide.remind`）。
+- ✅ 2026-12-15 台北場售票已公布並填好：taipei `ticket`（presale、onsale 都是 ISO）。加入行事曆按鈕只放在 `#flyremind` 裡的 `#frcal`（使用者覺得台北場專區再放一組是重複，已拿掉），2×2 排法（預購一列、開賣一列）。iPhone 行事曆按鈕連到實體檔 `taipei-presale.ics`／`taipei-onsale.ics`（iOS Safari 點 data: URL 的 .ics 沒反應，2026-12-15 改掉），**預購/開賣時間改了要重新產生這兩個檔**；`#flyremind` 中文文字寫在 `index.html` 的 `#frbox`，日期有變要手動改；taipei 也有 `guide`（其他語言的台北售票提醒小字讀 `guide.remind`）。
 - 六場的售票時間公布後：在「重要日期」的提醒卡片加上各場售票的「加入行事曆」按鈕（售票前一天提醒）。
 - 官方公布開演時間後，更新倒數的 19:00。
 - 使用者可能之後會傳現場影片，做成電腦版的背景影片（手機維持專輯封面）。

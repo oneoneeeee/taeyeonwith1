@@ -242,6 +242,7 @@ footer{font-size:.8rem;color:var(--muted);border-top:1px solid var(--line);paddi
 .remind{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;padding:16px 18px;margin-bottom:12px;border-radius:16px;background:var(--rose-soft);border:1px solid var(--line)}
 .remind-t{display:grid;gap:2px}.remind-t b{font-size:1.02rem}.remind-t span{font-weight:700;color:var(--rose)}.remind-t small{color:var(--muted);font-size:.8rem}
 .remind-b{display:flex;flex-wrap:wrap;gap:8px}
+.remind-b.calgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;flex:1 1 100%}.calgrid .cal-k{grid-column:1/-1;font-size:.82rem;font-weight:700;margin-top:4px}.calgrid small.cal-k{font-weight:400;margin-top:0}.calgrid .rbtn{white-space:nowrap;text-align:center;padding:9px 10px}
 .rbtn{display:inline-block;padding:9px 16px;border-radius:999px;background:var(--rose);color:#fff!important;text-decoration:none;font-weight:700;font-size:.88rem}
 .rbtn.ghost{background:transparent;border:1px solid var(--rose);color:var(--rose)!important}
 @media (max-width:640px){.remind-b{width:100%}.rbtn{flex:1;text-align:center}}
@@ -453,13 +454,12 @@ ul.tp-chk{list-style:none;padding:0}
     </div>
     <div class="remind fly-only" id="flyremind">
       <div class="remind-t" id="frbox"><b>🎫 台北場售票提醒</b><span>會員預購 12/26（六）12:00・全面開賣 12/27（日）12:00</span><small>拓元售票。官方會員要先在 12/19（六）11:59 前完成優先購票登記；加入行事曆會在前一天和前一小時提醒你</small></div>
-      <div class="remind-b" id="frcal" hidden></div>
+      <div class="remind-b calgrid" id="frcal" hidden></div>
     </div>
     <div class="tpcard" id="taipei" tabindex="-1" aria-labelledby="tp-h">
       <div class="tp-h"><b id="tp-h">🎫 F.L.Y. 台北場</b><span id="tpwhen">2027/4/3（六）· 台北大巨蛋</span><small>主辦：遠雄創藝｜還沒公布的寫「待公布」，主辦公告後會更新在這裡</small></div>
       <dl class="tp-info" id="tpinfo"></dl>
       <div class="tp-now" id="tpnow" hidden></div>
-      <div class="remind-b" id="tpcal" hidden></div>
       <div class="tp-sec">
         <h3>🚇 怎麼去</h3>
         <p>臺北大巨蛋：臺北市信義區忠孝東路四段 515 號（<a href="https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E5%8C%97%E5%A4%A7%E5%B7%A8%E8%9B%8B" target="_blank" rel="noopener">Google 地圖 ↗</a>）</p>
@@ -968,8 +968,9 @@ function renderTaipei(D){
   const al=((D&&D.meta&&D.meta.alerts)||[]).find(a=>/台北/.test(a.text||"")&&/售票|預購|開賣|票價/.test(a.text||""));const now=$("tpnow");
   if(al){now.replaceChildren(el("b",null,"最新狀況"+(al.when?"（"+al.when+"）":"")+"："),document.createTextNode(al.text||""));const u=safeUrl(al.url);if(u){const a=el("a",null,"來源 ↗");a.href=u;a.target="_blank";a.rel="noopener";now.append(a)}now.hidden=false}else now.hidden=true;
   const cs=[[tpCal(tk.presale,1),"預購","presale"],[tpCal(tk.onsale),"開賣","onsale"]].filter(x=>x[0]),two=cs.length>1;
-  const btns=()=>cs.flatMap(([c,k,f])=>{const a=el("a","rbtn",(two?k+"・":"")+"加入 iPhone 行事曆");a.href=c.ics;a.download="taeyeon-fly-taipei-"+f+".ics";const g=el("a","rbtn ghost",(two?k+"・":"")+"加入 Google 日曆");g.href=c.g;g.target="_blank";g.rel="noopener";return[a,g]});
-  [["tpcal",1],["frcal",0]].forEach(([id,n])=>{const box=$(id);if(cs.length){box.replaceChildren(...(n?[el("small","note",(two?"預購、開賣":"開賣")+"前一天、前一小時提醒你")]:[]),...btns());box.hidden=false}else{box.replaceChildren();box.hidden=true}});
+  const lbl={presale:"會員預購 "+tpTime(tk.presale||"").replace(/^\d{4}\//,""),onsale:"全面開賣 "+tpTime(tk.onsale||"").replace(/^\d{4}\//,"")};
+  const btns=()=>cs.flatMap(([c,k,f])=>{const a=el("a","rbtn","iPhone 行事曆");a.href="taipei-"+f+".ics";a.setAttribute("aria-label",k+"：加入 iPhone 行事曆");const g=el("a","rbtn ghost","Google 日曆");g.href=c.g;g.target="_blank";g.rel="noopener";g.setAttribute("aria-label",k+"：加入 Google 日曆");return[el("span","cal-k","📅 "+lbl[f]),a,g]});
+  const box=$("frcal");if(cs.length){box.replaceChildren(...btns());box.hidden=false}else{box.replaceChildren();box.hidden=true}
   const done=tpChecked();$("tpchk").replaceChildren(...TP_CHK.map(([id,f])=>{const li=el("li"),lb=el("label"),cb=document.createElement("input");cb.type="checkbox";cb.checked=done.includes(id);
     cb.onchange=()=>{const s=new Set(tpChecked());cb.checked?s.add(id):s.delete(id);try{localStorage.setItem("ty-tpchk",JSON.stringify([...s]))}catch(e){}};lb.append(cb,el("span",null,f(tk.platform)));li.append(lb);return li}))}
 renderTaipei(null);
