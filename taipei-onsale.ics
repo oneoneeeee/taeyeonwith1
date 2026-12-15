@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:taeyeon-fly-taipei-onsale-20261227T040000Z@oneoneeeee.github.io
-DTSTAMP:20261215T080000Z
+DTSTAMP:20261215T081500Z
 DTSTART:20261227T040000Z
 DTEND:20261227T050000Z
 SUMMARY:泰妍 F.L.Y. 台北場全面開賣 🎫
-DESCRIPTION:TAEYEON CONCERT F.L.Y. 2027/4/3 台北大巨蛋全面開賣（拓元售票）！記得只在官方售票管道購票。\nhttps://oneoneeeee.github.io/taeyeonwith1/#taipei
-URL:https://oneoneeeee.github.io/taeyeonwith1/#taipei
+DESCRIPTION:TAEYEON CONCERT F.L.Y. 2027/4/3 台北大巨蛋全面開賣（拓元售票）！記得只在官方售票管道購票。\n拓元活動頁：https://tixcraft.com/activity/detail/27_taeyeon
+URL:https://tixcraft.com/activity/detail/27_taeyeon
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:明天台北場全面開賣！先登入拓元、確認付款方式

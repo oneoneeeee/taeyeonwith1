@@ -453,7 +453,7 @@ ul.tp-chk{list-style:none;padding:0}
       <div class="remind-b"><a class="rbtn" href="unspecial.ics">加入 iPhone 行事曆</a><a class="rbtn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E6%B3%B0%E5%A6%8D%E3%80%8AUnspecial%E3%80%8B%E5%9B%9E%E6%AD%B8%20%F0%9F%8E%A7&dates=20261130T090000Z/20261130T100000Z&details=%E7%AC%AC%E5%9B%9B%E5%BC%B5%E6%AD%A3%E8%A6%8F%E5%B0%88%E8%BC%AF%E3%80%8AUnspecial%E3%80%8B%E4%BB%8A%E5%A4%A9%E7%99%BC%E8%A1%8C%EF%BC%81%0Ahttps%3A%2F%2Foneoneeeee.github.io%2Ftaeyeonwith1%2F" target="_blank" rel="noopener">加入 Google 日曆</a></div>
     </div>
     <div class="remind fly-only" id="flyremind">
-      <div class="remind-t" id="frbox"><b>🎫 台北場售票提醒</b><span>會員預購 12/26（六）12:00・全面開賣 12/27（日）12:00</span><small>拓元售票。官方會員要先在 12/19（六）11:59 前完成優先購票登記；加入行事曆會在前一天和前一小時提醒你</small></div>
+      <div class="remind-t" id="frbox"><b>🎫 台北場售票提醒</b><span>會員預購 12/26（六）12:00・全面開賣 12/27（日）12:00</span><small><a href="https://tixcraft.com/activity/detail/27_taeyeon" target="_blank" rel="noopener">拓元售票活動頁 ↗</a>。官方會員要先在 12/19（六）11:59 前完成優先購票登記；加入行事曆會在前一天和前一小時提醒你</small></div>
       <div class="remind-b calgrid" id="frcal" hidden></div>
     </div>
     <div class="tpcard" id="taipei" tabindex="-1" aria-labelledby="tp-h">
@@ -954,7 +954,7 @@ function tpTime(v){const m=/^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}))?/.exec(
   return `${+m[1]}/${+m[2]}/${+m[3]}（${WD[d.getDay()]}）`+(m[4]?` ${m[4]}:${m[5]}`:"")}
 function icsUtc(t){return new Date(t).toISOString().replace(/[-:]/g,"").replace(/\.\d{3}/,"")}
 function tpCal(onsale,pre){const t=Date.parse(onsale);if(!/T\d{2}:\d{2}/.test(onsale||"")||isNaN(t))return null;
-  const k=pre?"預購":"開賣",s=icsUtc(t),e=icsUtc(t+3600000),site="https://oneoneeeee.github.io/taeyeonwith1/#taipei",title="泰妍 F.L.Y. 台北場"+(pre?"會員預購":"開賣")+" 🎫",desc="TAEYEON CONCERT F.L.Y. 2027/4/3 台北大巨蛋"+(pre?"官方會員預購":"開賣")+"！記得只在官方售票管道購票。";
+  const k=pre?"預購":"開賣",s=icsUtc(t),e=icsUtc(t+3600000),site="https://tixcraft.com/activity/detail/27_taeyeon",title="泰妍 F.L.Y. 台北場"+(pre?"會員預購":"開賣")+" 🎫",desc="TAEYEON CONCERT F.L.Y. 2027/4/3 台北大巨蛋"+(pre?"官方會員預購":"開賣")+"！記得只在官方售票管道購票。";
   const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//To. TAEYEON//EN","CALSCALE:GREGORIAN","METHOD:PUBLISH","BEGIN:VEVENT","UID:taeyeon-fly-taipei-"+(pre?"presale":"onsale")+"-"+s+"@oneoneeeee.github.io","DTSTAMP:"+icsUtc(Date.now()),"DTSTART:"+s,"DTEND:"+e,"SUMMARY:"+title,"DESCRIPTION:"+desc+"\\n"+site,"URL:"+site,
     "BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:明天台北場"+k+"！先登入、確認付款方式","TRIGGER:-P1D","END:VALARM","BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:再一小時台北場"+k+"！","TRIGGER:-PT1H","END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n");
   return{ics:"data:text/calendar;charset=utf-8,"+encodeURIComponent(ics),g:"https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(title)+"&dates="+s+"/"+e+"&details="+encodeURIComponent(desc+"\n"+site)}}
