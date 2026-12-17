@@ -21,7 +21,7 @@
    }
   ],
   "headline": "台北大巨蛋售票公布：12/19 前完成會員登記、12/26 會員預購、12/27 拓元全面開賣！F.L.Y. 首爾場一個月後開跑。",
-  "updatedAt": "2026-12-16"
+  "updatedAt": "2026-12-17"
  },
  "tour": [
   {
@@ -1033,6 +1033,32 @@
    }
   },
   {
+   "date": "2026-12-14",
+   "category": "ticket",
+   "title": "F.L.Y. 首爾場會員預購售罄後，再釋出追加座位",
+   "summary": "1/15–17 KSPO DOME 的《F.L.Y. in Seoul》三場在 12/1、12/2 官方會員預購就連視野受限席都賣完。之後官方確認原本因場館欄杆工程保留的部分座位不影響觀看，追加開放 1 樓 1–15 區第 12 排與 2 樓部分視野受限席：12/14 國內會員、12/15 海外會員預購，12/17 晚上 8 點（韓國時間）一般販售，資格與座位細節以 Weverse 公告為準。",
+   "source": "Weverse 官方公告、Joy News 24",
+   "url": "https://weverse.io/taeyeon/notice/41809",
+   "tr": {
+    "ko": {
+     "title": "F.L.Y. 서울 콘서트 선예매 매진 후 추가 좌석 오픈",
+     "summary": "1/15–17 KSPO DOME 'F.L.Y. in Seoul' 3회 공연이 12/1·12/2 공식 팬클럽 선예매만으로 시야제한석까지 매진됐어요. 이후 난간 공사로 판매를 보류했던 좌석 중 관람에 지장이 없는 좌석(1층 1–15구역 12열, 2층 일부 시야제한석)을 추가 오픈했어요. 12/14 국내·12/15 글로벌 팬클럽 선예매, 12/17 오후 8시 일반 예매이며, 자격과 좌석 세부 사항은 위버스 공지를 확인해 주세요."
+    },
+    "ja": {
+     "title": "F.L.Y. ソウル公演、FC先行完売後に追加席を販売",
+     "summary": "1/15〜17 KSPO DOMEの「F.L.Y. in Seoul」3公演は、12/1・12/2の公式ファンクラブ先行だけで見切れ席まで完売。その後、手すり工事のため保留していた席のうち観覧に支障のない席（1階1〜15ブロック12列、2階の一部見切れ席）が追加販売に。12/14国内・12/15海外FC先行、12/17午後8時（日本時間）一般販売で、条件や座席の詳細はWeverseのお知らせで確認を。"
+    },
+    "th": {
+     "title": "F.L.Y. รอบโซลเปิดขายที่นั่งเพิ่มหลังบัตรหมดในพรีเซล",
+     "summary": "คอนเสิร์ต 'F.L.Y. in Seoul' ที่ KSPO DOME วันที่ 15–17 ม.ค. ขายหมดทั้ง 3 รอบตั้งแต่พรีเซลแฟนคลับวันที่ 1–2 ธ.ค. ต่อมาทางการยืนยันว่าที่นั่งบางส่วนที่เคยกันไว้เพราะงานซ่อมราวกั้นไม่กระทบการชม จึงเปิดขายเพิ่ม (ชั้น 1 โซน 1–15 แถว 12 และที่นั่งจำกัดมุมมองบางส่วนชั้น 2) พรีเซลแฟนคลับเกาหลี 14 ธ.ค. ต่างประเทศ 15 ธ.ค. และขายทั่วไป 17 ธ.ค. เวลา 18:00 น. (เวลาไทย) รายละเอียดดูประกาศใน Weverse"
+    },
+    "en": {
+     "title": "F.L.Y. Seoul adds more seats after presale sellout",
+     "summary": "All three 'F.L.Y. in Seoul' shows at KSPO DOME (Jan 15–17) sold out, obstructed-view seats included, in the Dec 1–2 fan club presales. Seats held back during railing construction were later cleared for sale (floor 1 blocks 1–15 row 12, plus some floor 2 obstructed-view seats): domestic fan club presale Dec 14, global Dec 15, general sale Dec 17 at 8 PM KST. Check the Weverse notice for eligibility and seat details."
+    }
+   }
+  },
+  {
    "date": "2026-12-13",
    "category": "sns",
    "title": "泰妍 SNS 曬紫色造型近照：「演唱會只剩一個月了」",
@@ -1107,32 +1133,6 @@
     "en": {
      "title": "Taeyeon on 'Salon Drip': why she became a homebody",
      "summary": "Taeyeon guested on Jang Do-yeon's TEO web show 'Salon Drip' (released Dec 8), her first variety appearance since 'Unspecial'. She said sightings of her going out kept causing a stir, so she chose to stay home, and it changed her personality. She's grateful but feels pressure that products she mentioned were saved from discontinuation, so she now avoids naming cosmetics. She also said her voice has never gone hoarse and actually gets stronger after concerts."
-    }
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "category": "ticket",
-   "title": "F.L.Y. 首爾場三場會員預購就全數售罄",
-   "summary": "SM 12/3 公布，1/15–17 在 KSPO DOME 的《F.L.Y. in Seoul》12/1 國內、12/2 海外官方會員預購（Melon Ticket）一開放，三場連視野受限席都全部賣完。巡演接著是澳門（1/30–31）、曼谷、香港、台北（4/3）、東京，演出會唱《Unspecial》的新歌。",
-   "source": "Joy News 24、TenAsia、Edaily",
-   "url": "https://www.joynews24.com/view/2033274",
-   "tr": {
-    "ko": {
-     "title": "F.L.Y. 서울 콘서트 3회, 선예매만으로 전석 매진",
-     "summary": "SM에 따르면 1/15–17 KSPO DOME에서 열리는 'F.L.Y. in Seoul'이 12/1 국내·12/2 글로벌 공식 팬클럽 선예매(멜론티켓)만으로 3회 모두 시야제한석까지 매진됐어요. 이후 마카오(1/30–31), 방콕, 홍콩, 타이베이(4/3), 도쿄로 투어가 이어지고 《Unspecial》 수록곡도 무대에서 들을 수 있어요."
-    },
-    "ja": {
-     "title": "F.L.Y. ソウル公演、ファンクラブ先行だけで3公演完売",
-     "summary": "SMによると、1/15〜17にKSPO DOMEで開催される「F.L.Y. in Seoul」は、12/1国内・12/2海外の公式ファンクラブ先行（Melon Ticket）だけで、3公演とも見切れ席まで完売。ツアーはこの後マカオ（1/30〜31）、バンコク、香港、台北（4/3）、東京と続き、『Unspecial』の新曲も披露予定です。"
-    },
-    "th": {
-     "title": "F.L.Y. รอบโซลบัตรหมดทั้ง 3 รอบตั้งแต่พรีเซลแฟนคลับ",
-     "summary": "SM เผยว่า 'F.L.Y. in Seoul' ที่ KSPO DOME วันที่ 15–17 ม.ค. ขายบัตรหมดทั้ง 3 รอบ รวมที่นั่งจำกัดมุมมอง ตั้งแต่พรีเซลแฟนคลับในเกาหลี (1 ธ.ค.) และต่างประเทศ (2 ธ.ค.) ทาง Melon Ticket จากนั้นทัวร์จะต่อที่มาเก๊า (30–31 ม.ค.) กรุงเทพฯ ฮ่องกง ไทเป (3 เม.ย.) และโตเกียว พร้อมเพลงใหม่จาก 《Unspecial》"
-    },
-    "en": {
-     "title": "All three F.L.Y. Seoul shows sell out in fan club presales",
-     "summary": "According to SM, 'F.L.Y. in Seoul' at KSPO DOME on Jan 15–17 sold out all three nights, obstructed-view seats included, during the official fan club presales on Melon Ticket (domestic Dec 1, global Dec 2). The tour continues to Macau (Jan 30–31), Bangkok, Hong Kong, Taipei (Apr 3) and Tokyo, with songs from Unspecial on the setlist."
     }
    }
   },
