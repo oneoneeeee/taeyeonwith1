@@ -43,7 +43,7 @@ async function loadData() {
   }
 }
 
-function showStart(t) { return new Date(t.date + "T19:00:00" + (TZ[t._id] || "+08:00")); }
+function showStart(t) { return new Date(t.date + "T" + (t.start || "19:00") + ":00" + (TZ[t._id] || "+08:00")); }
 function showEnd(t) { return new Date((t.endDate || t.date) + "T23:59:00" + (TZ[t._id] || "+08:00")); }
 function dayLabel(t, now) {
   const e = showEnd(t);

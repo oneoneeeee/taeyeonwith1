@@ -453,7 +453,7 @@ ul.tp-chk{list-style:none;padding:0}
       <div class="remind-b"><a class="rbtn" href="unspecial.ics">加入 iPhone 行事曆</a><a class="rbtn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E6%B3%B0%E5%A6%8D%E3%80%8AUnspecial%E3%80%8B%E5%9B%9E%E6%AD%B8%20%F0%9F%8E%A7&dates=20261130T090000Z/20261130T100000Z&details=%E7%AC%AC%E5%9B%9B%E5%BC%B5%E6%AD%A3%E8%A6%8F%E5%B0%88%E8%BC%AF%E3%80%8AUnspecial%E3%80%8B%E4%BB%8A%E5%A4%A9%E7%99%BC%E8%A1%8C%EF%BC%81%0Ahttps%3A%2F%2Foneoneeeee.github.io%2Ftaeyeonwith1%2F" target="_blank" rel="noopener">加入 Google 日曆</a></div>
     </div>
     <div class="remind fly-only" id="flyremind">
-      <div class="remind-t" id="frbox"><b>🎫 台北場售票提醒</b><span>會員預購 12/26（六）12:00・全面開賣 12/27（日）12:00</span><small><a href="https://tixcraft.com/activity/detail/27_taeyeon" target="_blank" rel="noopener">拓元售票活動頁 ↗</a>。官方會員要先在 12/19（六）11:59 前完成優先購票登記；加入行事曆會在前一天和前一小時提醒你</small></div>
+      <div class="remind-t" id="frbox"><b>🎫 台北場售票提醒</b><span>會員預購 12/26（六）12:00・全面開賣 12/27（日）12:00</span><small><a href="https://tixcraft.com/activity/detail/27_taeyeon" target="_blank" rel="noopener">拓元售票活動頁 ↗</a>。預購限 12/19 前已登記的會員、每人 2 張；全面開賣每人 4 張（含預購）。加入行事曆會在前一天和前一小時提醒你</small></div>
       <div class="remind-b calgrid" id="frcal" hidden></div>
     </div>
     <div class="tpcard" id="taipei" tabindex="-1" aria-labelledby="tp-h">
@@ -622,7 +622,7 @@ const LANGS={zh:"zh-Hant-TW",hk:"zh-Hant-HK",ko:"ko",th:"th",ja:"ja",en:"en"};
 const STOPS=[["seoul","SEOUL","한국어","ko"],["macau","MACAU","繁體中文","hk"],["bangkok","BANGKOK","ภาษาไทย","th"],["hongkong","HONG KONG","繁體中文","hk"],["taipei","TAIPEI","繁體中文","zh"],["tokyo","TOKYO","日本語","ja"]];
 const CITY={seoul:{zh:"首爾",ko:"서울",th:"โซล",ja:"ソウル",en:"Seoul"},macau:{zh:"澳門",ko:"마카오",th:"มาเก๊า",ja:"マカオ",en:"Macau"},bangkok:{zh:"曼谷",ko:"방콕",th:"กรุงเทพฯ",ja:"バンコク",en:"Bangkok"},hongkong:{zh:"香港",ko:"홍콩",th:"ฮ่องกง",ja:"香港",en:"Hong Kong"},taipei:{zh:"台北",ko:"타이베이",th:"ไทเป",ja:"台北",en:"Taipei"},tokyo:{zh:"東京",ko:"도쿄",th:"โตเกียว",ja:"東京",en:"Tokyo"}};
 const VENUE={"紅磡體育館":{ko:"홍콩 콜로세움",th:"Hong Kong Coliseum",ja:"香港コロシアム",en:"Hong Kong Coliseum"},"台北大巨蛋":{ko:"타이베이 돔",th:"Taipei Dome",ja:"台北ドーム",en:"Taipei Dome"}};
-const STATUS={"即將登場":{ko:"곧 공연",th:"เร็ว ๆ นี้",ja:"まもなく",en:"Coming up"},"售票待公布":{ko:"예매 일정 미정",th:"รอประกาศขายบัตร",ja:"チケット情報待ち",en:"Tickets TBA"},"日期待確認":{ko:"날짜 확인 중",th:"รอยืนยันวันที่",ja:"日程確認中",en:"Date TBC"},"已結束":{ko:"종료",th:"จบแล้ว",ja:"終了",en:"Ended"}};
+const STATUS={"售票中":{ko:"예매 중",th:"กำลังขายบัตร",ja:"発売中",en:"On sale"},"全場售罄":{ko:"전석 매진",th:"ขายหมดแล้ว",ja:"全公演完売",en:"Sold out"},"12/26 會員預購":{ko:"12/26 선예매",th:"พรีเซล 26 ธ.ค.",ja:"12/26 FC先行",en:"Presale Dec 26"},"一般販售待公布":{ko:"일반 판매 미정",th:"รอประกาศขายทั่วไป",ja:"一般発売は未定",en:"General sale TBA"},"即將登場":{ko:"곧 공연",th:"เร็ว ๆ นี้",ja:"まもなく",en:"Coming up"},"售票待公布":{ko:"예매 일정 미정",th:"รอประกาศขายบัตร",ja:"チケット情報待ち",en:"Tickets TBA"},"日期待確認":{ko:"날짜 확인 중",th:"รอยืนยันวันที่",ja:"日程確認中",en:"Date TBC"},"已結束":{ko:"종료",th:"จบแล้ว",ja:"終了",en:"Ended"}};
 const SALE={ko:d=>d+" 예매 오픈",th:d=>"เปิดขาย "+d,ja:d=>d+" 発売",en:d=>"On sale "+d};
 const S={
 zh:{datesH:"重要日期",datesNote:"還沒到、要準備的事：開賣、預購、發行時間",lgH:"TAENG LOG",lcNote:"官方 Live Clip，錄音室現場版，點清單就會在上方播放。",ccNote:"2019–2025 巡演紀錄，台北場放最前面，還有回歸倒數直播。",dcNote:"舞蹈練習與舞台影片",rxNote:"聊天談心、美妝、特別企劃和綜藝客串，放鬆看",bhNote:"每次回歸的 MV、錄音、封面拍攝幕後，按專輯看",lgNote:"泰妍官方頻道的幕後與旅行 vlog，點清單就會在上方播放。",pick:"選擇城市",ticketAria:"下一場演唱會",cd:c=>`距離${c}場`,days:n=>n+" 天",today:"就是今天",ended:"已結束",loading:"最新消息載入中…",fail:"暫時連不上資料，請稍後再開一次。",nodb:"登入 claude.ai 後就能看到最新消息。",updated:"最後更新：",alertsH:"要注意的事",alertsEmpty:"搶票、新專輯發行這類重要日期會出現在這裡。",notice:"看公告",note:"注意",phNote:"滑鼠移上去會暫停，點照片可以放大。",fb:"前往泰妍粉專 ↗",all:"全部",pc:{stage:"舞台",shoot:"寫真",daily:"日常"},noPhotos:"還沒有照片。",yr:{all:"所有年代",early:"2007–2014 少女時代",solo:"2015–2019 個人出道",recent:"2020–現在"},photo:"照片",mvH:"MV 歌單",mvNote:"點卡片就會在上方播放，播完自動接下一首。",mvFull:"完整播放器 ↗",mood:{soft:"睡前溫柔",bright:"輕快帥氣"},official:"官方 MV",search:"在 YouTube 搜尋",noMv:"還沒有 MV。",newsH:"最新消息",newsNote:"",cat:{tour:"演唱會",ticket:"售票",music:"音樂",tv:"綜藝",sns:"社群",other:"其他"},noNews:"消息每天會自動更新，第一批正在整理中。",tourH:"巡演場次",tourNote:"紅色那列是你選的城市。日期以主辦公告為準。",noTour:"巡演日期會出現在這裡。",posterB:"F.L.Y. 巡演宣傳圖",notice2:"官方公告 ↗",posterS:"點一下放大看",tlH:"一路走來",era:["出道前","少女時代隊長","個人歌手"],close:"關閉",prev:"上一張",next:"下一張"},
@@ -753,7 +753,7 @@ function renderTour(stops){
   const tp=stops.find(s=>s._id===city);$("cdlabel").textContent=T("cd")(cityName(city));
   if(tp){
     const d=parseDay(tp.date);
-    if(d){cdTarget=Date.parse(tp.date+"T19:00:00"+(CDTZ[tp._id]||"+08:00"));cdRun();$("when").textContent=fmt(tp.date)}
+    if(d){cdTarget=Date.parse(tp.date+"T"+(tp.start||"19:00")+":00"+(CDTZ[tp._id]||"+08:00"));cdRun();$("when").textContent=fmt(tp.date)}
     $("where").textContent=[cityName(tp._id,tp.city),venueName(tp.venue||"")].filter(Boolean).join(" · ");
   }
 }
@@ -959,7 +959,7 @@ function tpCal(onsale,pre){const t=Date.parse(onsale);if(!/T\d{2}:\d{2}/.test(on
   const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//To. TAEYEON//EN","CALSCALE:GREGORIAN","METHOD:PUBLISH","BEGIN:VEVENT","UID:taeyeon-fly-taipei-"+(pre?"presale":"onsale")+"-"+s+"@oneoneeeee.github.io","DTSTAMP:"+icsUtc(Date.now()),"DTSTART:"+s,"DTEND:"+e,"SUMMARY:"+title,"DESCRIPTION:"+desc+"\\n"+site,"URL:"+site,
     "BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:明天台北場"+k+"！先登入、確認付款方式","TRIGGER:-P1D","END:VALARM","BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:再一小時台北場"+k+"！","TRIGGER:-PT1H","END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n");
   return{ics:"data:text/calendar;charset=utf-8,"+encodeURIComponent(ics),g:"https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(title)+"&dates="+tpLoc(t)+"/"+tpLoc(t+3600000)+"&ctz=Asia%2FTaipei&details="+encodeURIComponent(desc+"\n"+site)}}
-const TP_CHK=[["acct",p=>"先註冊售票平台帳號（"+(p||"平台公布後更新")+"），完成手機與實名認證"],["pay",()=>"確認付款方式：信用卡額度、平台支援的卡別"],["gl",()=>"想搶會員預購：確認泰妍官方會員（GL）資格與預購規則，以主辦公告為準"],["net",()=>"開賣前準備穩定網路，提早登入、對好時間"],["news",()=>"追蹤主辦遠雄創藝與官方公告，留意售票時間、規則有沒有變"],["safe",()=>"只在官方售票管道買票，小心私下轉售和詐騙，不給別人帳號密碼"]];
+const TP_CHK=[["acct",p=>"先註冊售票平台帳號（"+(p||"平台公布後更新")+"），完成手機驗證"],["pay",()=>"確認付款方式：信用卡額度、支援的卡別（VISA、Mastercard、JCB、銀聯），選位後 10 分鐘內要完成"],["gl",()=>"會員預購（限 12/19 前已登記）：先把 Weverse 會員編號複製好，英文數字完整輸入、中間不留空格"],["net",()=>"開賣前準備穩定網路，提早登入、對好時間"],["news",()=>"追蹤主辦遠雄創藝與官方公告，留意售票時間、規則有沒有變"],["safe",()=>"只在官方售票管道買票，小心私下轉售和詐騙，不給別人帳號密碼"]];
 function tpChecked(){try{return JSON.parse(localStorage.getItem("ty-tpchk")||"[]")}catch(e){return[]}}
 function renderTaipei(D){
   const tp=(D&&Array.isArray(D.tour)?D.tour:[]).find(s=>s._id==="taipei")||{},tk=tp.ticket||{},tba="待公布";
