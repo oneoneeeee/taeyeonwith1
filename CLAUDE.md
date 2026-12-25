@@ -32,7 +32,7 @@
 | `poster_2.jpg` | F.L.Y. 巡演宣傳圖（巡演日期下的小卡） |
 | `favicon.png`、`apple-touch-icon.png` | 網站圖示：泰妍簽名（白底黑字）。`index.html` 引用時帶 `?v=sig2`，換圖要改版本號 |
 | `theme-fly.css` | F.L.Y. 水下主題的全部樣式（只在 `<html data-theme="fly">` 時生效），見下方「主題」 |
-| `og-image-taipei.jpg`、`og-image-taipei-fly.jpg` | 分享預覽卡片（1200×630，左邊是使用者 2026-12-25 傳的台北場海報裁切，右邊「To. TAEYEON」字樣）。`<head>` 的 og:image／twitter:image 用 `og-image-taipei.jpg`（酒紅版）；水藍版 `og-image-taipei-fly.jpg` 備用。**換預覽圖要用新檔名**，社群平台會快取舊圖。`og-image.jpg`、`og-image-fly.jpg` 是舊的東京場版，留給已快取的舊連結 |
+| `og-image-taipei.jpg`、`og-image-taipei-fly.jpg` | 分享預覽卡片（1200×630，左邊是使用者 2026-12-25 傳的台北場海報裁切，右邊「To. TAEYEON」字樣）。`<head>` 的 og:image／twitter:image 用 `og-image-taipei-fly.jpg`（水藍版，使用者 2026-12-25 選的）；酒紅版 `og-image-taipei.jpg` 備用。**換預覽圖要用新檔名**，社群平台會快取舊圖。`og-image.jpg`、`og-image-fly.jpg` 是舊的東京場版，留給已快取的舊連結 |
 | `manifest.webmanifest` | 加到手機主畫面設定（standalone、`#0d0a0b`，不做離線快取）；圖示 `icon-192.png`、`icon-512.png`、`icon-maskable-512.png`（由 `apple-touch-icon.png` 簽名圖放大，maskable 版內容縮在中央安全區） |
 | `*.webp` | 每張 `p*.jpg`、`cover_2.jpg`、`poster_2.jpg` 都有同名 `.webp`（品質 80；跑馬燈圖寬度上限 900px、背景 1920px）。原 jpg 保留當備援 |
 | `widget.html`、`widget/loader.js`、`widget/scriptable.js` | 手機桌面小工具安裝頁（2026-12-05）。使用者貼進 Scriptable 的是 `widget/loader.js`（每次執行抓最新的 `widget/scriptable.js`），所以改 `scriptable.js` 推上去就會自動生效，不用叫使用者重貼。iPhone 用 Scriptable 腳本 `widget/scriptable.js`（直接讀 `data.json`：`tour` 的 date/endDate/dateLabel/city/venue/status/_id、`news[].date/title`、`meta.alerts`、`meta.updatedAt`）；Android 用 KWGT 公式讀 `data.json` 的 `.news[0].title`、`.meta.headline`，台北場倒數寫死 2027/4/3。大尺寸小工具最下面一排 4 張隨機跑馬燈照片，讀 `widget/photos.json`（可用編號）＋`widget/thumbs/tNNN.jpg`（240px 正方形縮圖）。**改 data.json 欄位名稱或結構時要一起改這兩個小工具**；只是更新內容不用動。 |
