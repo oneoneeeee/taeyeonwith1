@@ -3,12 +3,6 @@
   "alerts": [
    {
     "level": "warn",
-    "when": "12/27 12:00",
-    "text": "台北場售票：今天 12/27（日）12:00 拓元全面開賣，每人限 4 張（含 12/26 會員預購已買的）。票價 NT$ 6,680／6,280／5,880／4,880／4,280／3,880，全場對號座位。只能電腦配位，10 分鐘內要選好付款和取票方式。特B1、B2 區部分視線受阻，看不到主舞台螢幕和中後段。3/29 起 7-11 ibon 取票。只認拓元與遠雄創藝官方公告，小心代搶、私下轉讓詐騙。",
-    "url": "https://www.businessweekly.com.tw/style/blog/3023783"
-   },
-   {
-    "level": "warn",
     "when": "1/9–1/10",
     "text": "曼谷場（2/27 Impact Arena）：1/9（六）13:00–19:00 泰妍官方會員 GL 預購、1/10（日）13:00 公開發售（台灣時間），平台 Thaiticketmajor。票價 THB 6,700（SoSpecial 站位套票）／6,300／5,900／4,600／3,900／2,900。",
     "url": "https://mgronline.com/entertainment/detail/9690000116141"
@@ -20,8 +14,8 @@
     "when": "~2027/1/6"
    }
   ],
-  "headline": "台北大巨蛋今天（12/27 日）中午 12:00 拓元全面開賣！每人限 4 張（含預購），記得提早登入、只能電腦配位！",
-  "updatedAt": "2026-12-27"
+  "headline": "台北大巨蛋 12/27 開賣後秒殺完售！還沒搶到的先盯遠雄創藝與拓元公告，等加場或釋票消息。",
+  "updatedAt": "2026-12-28"
  },
  "tour": [
   {
@@ -690,7 +684,7 @@
    "date": "2027-04-03",
    "dateLabel": "4/3",
    "highlight": true,
-   "status": "12/27 12:00 開賣",
+   "status": "已售罄",
    "venue": "台北大巨蛋",
    "_id": "taipei",
    "ticket": {
@@ -738,8 +732,8 @@
        "非實名制；購票後 3 日內可退票（收 5% 手續費）"
       ]
      ],
-     "now": "優先購票登記已在 12/19 截止。12/26（六）中午開放已登記的官方會員預購，每人限 2 張，要在拓元輸入 Weverse 會員編號（英文數字完整輸入、不留空格）；12/27（日）中午全面開賣，每人限 4 張（含預購）。3/29 起可到 7-11 ibon 取票。",
-     "remind": "12/26（六）12:00 會員預購（限已登記者）、12/27（日）12:00 全面開賣（台灣時間）"
+     "now": "12/27（日）中午拓元全面開賣後，近 4 萬張票很快就全數售完。目前主辦遠雄創藝還沒公布加場或釋票，只認拓元與遠雄創藝官方公告，小心代搶、私下轉讓詐騙。3/29 起可到 7-11 ibon 取票。",
+     "remind": "已售罄 · 加場／釋票消息請盯遠雄創藝與拓元公告"
     },
     "hk": {
      "rows": [
@@ -776,8 +770,8 @@
        "非實名制；購票後 3 日內可退票（收 5% 手續費）"
       ]
      ],
-     "now": "優先購票登記已喺 12/19 截止。12/26（六）中午開放俾已登記嘅官方會員預購，每人限 2 張，要喺拓元輸入 Weverse 會員編號（英文數字完整輸入、唔好留空格）；12/27（日）中午公開發售，每人限 4 張（連預購）。3/29 起可以去 7-11 ibon 取票。",
-     "remind": "12/26（六）12:00 會員預購（限已登記者）、12/27（日）12:00 公開發售（台灣時間）"
+     "now": "12/27（日）中午拓元全面開賣後，近 4 萬張飛好快就全部賣晒。主辦遠雄創藝暫時未公布加場或者釋票，只信拓元同遠雄創藝官方公告，小心代搶、私下轉讓呃錢。3/29 起可以去 7-11 ibon 取飛。",
+     "remind": "已售罄 · 加場／釋票消息留意遠雄創藝同拓元公告"
     },
     "ko": {
      "rows": [
@@ -814,8 +808,8 @@
        "비실명제 · 구매 후 3일 이내 환불 가능(수수료 5%)"
       ]
      ],
-     "now": "선예매 등록은 12/19에 마감됐어요. 등록한 공식 팬클럽 회원은 12/26(토) 오후 1시부터 1인 2매까지 선예매할 수 있고, tixCraft에서 Weverse 멤버십 번호를 띄어쓰기 없이 입력해야 해요. 일반 예매는 12/27(일) 오후 1시, 1인 4매(선예매 포함)까지예요(한국 시간). 티켓은 3/29부터 대만 세븐일레븐 ibon에서 수령해요.",
-     "remind": "12/26(토) 13:00 팬클럽 선예매(등록자 한정), 12/27(일) 13:00 일반 예매 (한국 시간)"
+     "now": "12/27(일) 오후 1시(한국 시간) tixCraft 일반 예매가 열린 뒤 약 4만 석이 순식간에 매진됐어요. 주최사 원시옹 창이는 아직 추가 공연이나 추가 좌석을 발표하지 않았어요. tixCraft와 주최사 공식 공지만 믿고, 대리 예매·개인 양도 사기를 조심하세요. 티켓은 3/29부터 대만 세븐일레븐 ibon에서 수령할 수 있어요.",
+     "remind": "매진 · 추가 공연/추가 좌석은 주최사와 tixCraft 공지를 확인하세요"
     },
     "ja": {
      "rows": [
@@ -852,8 +846,8 @@
        "なし・購入後3日以内は払い戻し可（手数料5%）"
       ]
      ],
-     "now": "先行登録は12/19で締め切られました。登録済みの公式ファンクラブ会員は12/26（土）13時から1人2枚まで先行購入でき、tixCraftでWeverseの会員番号をスペースなしで入力します。一般発売は12/27（日）13時、1人4枚まで（先行分を含む、日本時間）。チケットは3/29から台湾のセブン-イレブンのibonで受け取れます。",
-     "remind": "12/26（土）13:00 FC先行（登録済みの方のみ）、12/27（日）13:00 一般発売（日本時間）"
+     "now": "12/27（日）13時（日本時間）にtixCraftで一般発売が始まると、約4万枚があっという間に完売しました。主催の遠雄創藝はまだ追加公演や追加席を発表していません。tixCraftと主催の公式発表だけを信じ、代行購入や個人間譲渡の詐欺に注意してください。チケットは3/29から台湾のセブンイレブンibonで発券できます。",
+     "remind": "完売 · 追加公演・追加席は主催とtixCraftの発表をチェック"
     },
     "th": {
      "rows": [
@@ -890,8 +884,8 @@
        "ไม่ใช้ระบบระบุชื่อ · ขอคืนบัตรได้ภายใน 3 วันหลังซื้อ (ค่าธรรมเนียม 5%)"
       ]
      ],
-     "now": "ปิดลงทะเบียนพรีเซลแล้วเมื่อ 19 ธ.ค. สมาชิกที่ลงทะเบียนไว้ซื้อพรีเซลได้ 26 ธ.ค. (ส.) 11:00 น. คนละไม่เกิน 2 ใบ โดยต้องกรอกหมายเลขสมาชิก Weverse ใน tixCraft แบบไม่เว้นวรรค ส่วนขายทั่วไป 27 ธ.ค. (อา.) 11:00 น. คนละไม่เกิน 4 ใบ รวมพรีเซล (เวลาไทย) รับบัตรที่ตู้ ibon ใน 7-Eleven ไต้หวันตั้งแต่ 29 มี.ค.",
-     "remind": "26 ธ.ค. (ส.) 11:00 น. พรีเซลแฟนคลับ (เฉพาะผู้ลงทะเบียนแล้ว), 27 ธ.ค. (อา.) 11:00 น. ขายทั่วไป (เวลาไทย)"
+     "now": "หลังเปิดขายทั่วไปทาง tixCraft วันที่ 27 ธ.ค. เวลา 11:00 น. (เวลาไทย) บัตรราว 4 หมื่นใบขายหมดในเวลาอันสั้น ผู้จัด Farglory Entertainment ยังไม่ประกาศเพิ่มรอบหรือปล่อยบัตรเพิ่ม เชื่อเฉพาะประกาศทางการของ tixCraft และผู้จัด ระวังมิจฉาชีพรับกดบัตรหรือขายต่อ รับบัตรได้ที่ 7-Eleven ibon ในไต้หวันตั้งแต่ 29 มี.ค.",
+     "remind": "บัตรขายหมดแล้ว · ติดตามประกาศเพิ่มรอบ/ปล่อยบัตรจากผู้จัดและ tixCraft"
     },
     "en": {
      "rows": [
@@ -928,8 +922,8 @@
        "Not required · refunds within 3 days of purchase (5% fee)"
       ]
      ],
-     "now": "Presale registration closed on Dec 19. Registered fan club members can buy up to 2 tickets from Sat Dec 26, 12:00, entering their Weverse membership number on tixCraft with no spaces. General sale opens Sun Dec 27, 12:00, up to 4 per person including presale purchases (GMT+8). Pick up tickets at 7-Eleven ibon kiosks in Taiwan from Mar 29.",
-     "remind": "Fan club presale Sat Dec 26, 12:00 (registered members only); general sale Sun Dec 27, 12:00 (GMT+8)"
+     "now": "About 40,000 tickets sold out moments after the general sale opened on tixCraft on Sun Dec 27 at 12:00 (GMT+8). Organizer Farglory Entertainment has not announced an extra show or seat release yet. Trust only official tixCraft and organizer notices and watch out for resale scams. Ticket pickup at 7-Eleven ibon kiosks in Taiwan starts Mar 29.",
+     "remind": "Sold out · watch organizer and tixCraft notices for extra shows or seat releases"
     }
    },
    "start": "18:00"
@@ -1106,6 +1100,32 @@
  ],
  "news": [
   {
+   "date": "2026-12-27",
+   "category": "ticket",
+   "title": "F.L.Y. 台北大巨蛋開賣秒殺：近 4 萬張票一下子全數售完",
+   "summary": "4/3 台北大巨蛋場 12/26 會員預購、12/27 中午拓元全面開賣，連兩天搶票，媒體報導近 4 萬張票開賣後很快就賣光，不少粉絲直呼比 IU 還難搶。票價 NT$ 3,880–6,680、全場對號座位，晚上 6 點開演。會不會加場或釋出剩票，要看主辦遠雄創藝後續公告；3/29 起可到 7-11 ibon 取票。",
+   "source": "NOWnews、品傳媒、TVBS",
+   "url": "https://www.nownews.com/news/6903997",
+   "tr": {
+    "ko": {
+     "title": "F.L.Y. 타이베이 돔 순식간에 매진: 약 4만 석 전석 판매",
+     "summary": "4/3 타이베이 돔 공연이 12/26 팬클럽 선예매, 12/27 오후 1시(한국 시간) tixCraft 일반 예매까지 이틀간 티켓 전쟁을 치렀고, 약 4만 석이 순식간에 매진됐다고 현지 언론이 전했어요. 팬들 사이에선 \"아이유보다 어렵다\"는 말까지 나왔어요. 티켓은 NT$ 3,880–6,680, 전석 지정석, 현지 시간 오후 6시 공연이에요. 추가 공연이나 잔여석 판매 여부는 주최사 원시옹 창이의 공지를 기다려야 해요."
+    },
+    "ja": {
+     "title": "F.L.Y. 台北ドーム公演が即完売：約4万枚が一瞬で売り切れ",
+     "summary": "4/3の台北ドーム公演は12/26のFC先行、12/27 13時（日本時間）のtixCraft一般発売と2日間の争奪戦となり、約4万枚がすぐに完売したと現地メディアが報じました。ファンからは「IUより取りにくい」との声も。料金はNT$ 3,880〜6,680、全席指定、現地時間18時開演。追加公演や残席販売があるかは主催・遠雄創藝の今後の発表次第です。"
+    },
+    "th": {
+     "title": "F.L.Y. ไทเปโดม บัตรหมดเกลี้ยง: ราว 4 หมื่นใบขายหมดในพริบตา",
+     "summary": "รอบไทเปโดม 3 เม.ย. เปิดพรีเซลแฟนคลับ 26 ธ.ค. และขายทั่วไปทาง tixCraft 27 ธ.ค. 11:00 น. (เวลาไทย) สื่อไต้หวันรายงานว่าบัตรราว 4 หมื่นใบขายหมดในเวลาอันสั้น แฟน ๆ บอกว่ากดยากกว่า IU อีก ราคา NT$ 3,880–6,680 ที่นั่งระบุทุกที่ เริ่มแสดง 18:00 น. เวลาท้องถิ่น ส่วนจะเพิ่มรอบหรือปล่อยบัตรที่เหลือหรือไม่ ต้องรอประกาศจากผู้จัด Farglory Entertainment"
+    },
+    "en": {
+     "title": "F.L.Y. Taipei Dome sells out in moments: about 40,000 tickets gone",
+     "summary": "After a two-day ticket rush — fan club presale on Dec 26 and general sale on tixCraft on Dec 27 at 1 PM KST — Taiwanese media reported that about 40,000 tickets for the Apr 3 Taipei Dome show sold out almost instantly, with fans saying it was harder than getting IU tickets. Prices ran NT$ 3,880–6,680, all reserved seating, show at 6 PM local time. Whether an extra show or leftover seats follow depends on organizer Farglory Entertainment."
+    }
+   }
+  },
+  {
    "date": "2026-12-21",
    "category": "ticket",
    "title": "F.L.Y. 東京場一般先行抽選截止，兩天開演時間也公布",
@@ -1154,32 +1174,6 @@
     "en": {
      "title": "Taeyeon shows off a new short red hairstyle",
      "summary": "Taeyeon posted car selfies on Instagram on Dec 17, wearing a red-toned bob with straight bangs and a white top, and joked that her hair looks yellow. With the Seoul shows opening Jan 15, fans are excited about the new look."
-    }
-   }
-  },
-  {
-   "date": "2026-12-15",
-   "category": "ticket",
-   "title": "F.L.Y. 台北大巨蛋售票公布：12/26 會員預購、12/27 拓元開賣",
-   "summary": "主辦遠雄創藝公布 4/3 台北大巨蛋場售票：泰妍官方會員要先在 12/15–12/19 11:59 完成優先購票登記，12/26 中午到傍晚 6 點預購，12/27 中午在拓元售票獨家全面開賣。票價分六級 NT$ 3,880–6,680，全場對號座位，晚上 6 點開演，3/29 起可到 7-11 ibon 取票。泰妍也透露這次巡演會調配新的專屬香味。",
-   "source": "NOWnews、緯來新聞、Yahoo 新聞",
-   "url": "https://www.nownews.com/news/6900955",
-   "tr": {
-    "ko": {
-     "title": "F.L.Y. 타이베이 돔 예매 공개: 12/26 팬클럽 선예매, 12/27 tixCraft 일반 예매",
-     "summary": "주최사 원시옹 창이(遠雄創藝)가 4/3 타이베이 돔 공연 예매 일정을 공개했어요. 공식 팬클럽 회원은 12/15–12/19 12:59(한국 시간)까지 선예매 등록을 해야 하고, 12/26 오후 1시~7시 선예매, 12/27 오후 1시 tixCraft에서 단독 일반 예매가 열려요. 티켓은 6단계 NT$ 3,880–6,680, 전석 지정석이고 현지 시간 오후 6시 공연이에요. 태연은 이번 투어를 위해 새로운 공연 전용 향도 만들고 있다고 밝혔어요."
-    },
-    "ja": {
-     "title": "F.L.Y. 台北ドーム公演チケット発表：12/26 FC先行、12/27 tixCraftで一般発売",
-     "summary": "主催の遠雄創藝が4/3台北ドーム公演のチケット情報を発表。公式ファンクラブ会員は12/15〜12/19 12:59（日本時間）に先行登録が必要で、12/26 13時〜19時に先行販売、12/27 13時にtixCraftで独占一般発売。料金は6種類でNT$ 3,880〜6,680、全席指定、現地時間18時開演です。テヨンは今回のツアーのために新しい専用の香りも調合中だと明かしました。"
-    },
-    "th": {
-     "title": "F.L.Y. ไทเปโดม ประกาศขายบัตร: พรีเซลแฟนคลับ 26 ธ.ค. ขายทั่วไป 27 ธ.ค. ทาง tixCraft",
-     "summary": "ผู้จัด Farglory Entertainment ประกาศขายบัตรรอบไทเปโดม 3 เม.ย.: สมาชิกแฟนคลับทางการต้องลงทะเบียนสิทธิ์ 15–19 ธ.ค. (ถึง 10:59 น. เวลาไทย) พรีเซล 26 ธ.ค. 11:00–17:00 น. และขายทั่วไป 27 ธ.ค. 11:00 น. ทาง tixCraft ราคา 6 ระดับ NT$ 3,880–6,680 ที่นั่งระบุทุกที่ เริ่มแสดง 18:00 น. เวลาท้องถิ่น แทยอนยังเผยว่ากำลังปรุงกลิ่นหอมใหม่สำหรับคอนเสิร์ตครั้งนี้ด้วย"
-    },
-    "en": {
-     "title": "F.L.Y. Taipei Dome tickets: fan club presale Dec 26, general sale Dec 27 on tixCraft",
-     "summary": "Organizer Farglory Entertainment announced ticketing for the Apr 3 Taipei Dome show. Official fan club members must register for presale Dec 15–19 (until 12:59 KST), presale runs Dec 26 from 1 PM to 7 PM KST, and general sale opens Dec 27 at 1 PM KST exclusively on tixCraft. Six price tiers from NT$ 3,880 to 6,680, all reserved seating, show at 6 PM local time. Taeyeon also shared she is blending a new signature scent for this tour."
     }
    }
   },
